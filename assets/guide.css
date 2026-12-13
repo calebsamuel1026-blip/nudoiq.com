@@ -81,3 +81,8 @@
   .cta{padding:28px 22px}
   .cta .btn{width:100%}
 }
+
+/* 2026-12-13 contrast (SEO audit, Low): text at least 4.5:1. #2551B8 on the peri title panel was 4.36, the byline at .85 opacity 3.42, #888 on white 3.54. Guide pages only. */
+:root{--blue-deep:#1E40A0;--g3:#6B6B6B}
+.byline{opacity:1}
+.prose a{color:#2D5CF0}
