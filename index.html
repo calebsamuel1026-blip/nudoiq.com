@@ -7,6 +7,8 @@ var q=[],armed=0,last=0,t0=0;["pointerdown","keydown","touchstart"].forEach(func
 function next(){if(!q.length){armed=0;return}var busy=Date.now()-last<1000||(navigator.scheduling&&navigator.scheduling.isInputPending&&navigator.scheduling.isInputPending());
 if(busy&&Date.now()-t0<15000)return setTimeout(next,400);var f=q.shift();try{f()}catch(e){}setTimeout(next,1500)}
 function arm(){if(armed)return;armed=1;t0=Date.now();setTimeout(next,1200)}
+/* a store click sends every waiting tag at once (same as /get/), so a fast click is still counted */
+addEventListener("click",function(e){var l=e.target.closest&&e.target.closest('a[href*="bjilnjgfdndecmamphkkcpplfmniocgk"]');if(l)q.splice(0).forEach(function(f){try{f()}catch(x){}})},true);
 return function(f){q.push(f);if(!armed){document.readyState==='complete'?arm():addEventListener('load',arm)}}})();</script>
   <!-- 2026-10-18 checkout-cancel screen (research/ops/OPS-LEAKS-2026-10-18.md #5): Stripe's cancel_url is /?checkout=cancel.
        That visitor gets one screen: one line, one button back to the Relay load board, where NudoIQ shows its free-week
