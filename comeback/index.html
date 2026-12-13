@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>Your free week | NudoIQ</title>
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://nudoiq.com/comeback/">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/icons/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="/icons/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/icons/favicon-144.png" type="image/png" sizes="144x144">
+  <link rel="icon" href="/icons/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/doc.css">
+  <style>[hidden]{display:none!important}h1{line-height:1.2}#steps{padding-left:1.2em;margin-bottom:20px}</style>
+</head>
+<body>
+  <header class="top"><div class="wrap topin">
+    <a class="brand" href="/" aria-label="NudoIQ home"><svg class="wordmark" viewBox="0 0 158 40" role="img" aria-label="NudoIQ"><text x="0" y="31" font-family="Inter Tight, Inter, Arial, sans-serif" font-size="32" font-weight="600" letter-spacing="-0.03em"><tspan fill="#3366FF">N</tspan><tspan fill="#161616">udoIQ</tspan></text></svg></a>
+  </div></header>
+  <main class="wrap" style="max-width:640px;padding:48px 20px">
+    <div class="section" id="box" aria-live="polite">
+      <h1 id="h">Start your free week</h1>
+      <p id="p">No card. It stops after 7 days and nothing is charged. Staying is $49.99 a month.</p>
+      <ol id="steps" hidden></ol>
+      <p><button id="go" type="button" style="display:inline-block;border:0;cursor:pointer;font:600 17px/1.2 'Inter Tight',Inter,Arial,sans-serif;padding:16px 26px;border-radius:8px;background:#3366FF;color:#fff;text-decoration:none">Start free week</button><a id="cta" hidden rel="noopener" style="display:inline-block;border:0;cursor:pointer;font:600 17px/1.2 'Inter Tight',Inter,Arial,sans-serif;padding:16px 26px;border-radius:8px;background:#3366FF;color:#fff;text-decoration:none"></a></p>
+    </div>
+  </main>
+  <script>
+    // One-use comeback link: the token is in the #fragment, so it never reaches a server log. The week starts on the click,
+    // not on page load, so an email link scanner cannot spend it. Server: rpc nq_comeback_redeem.
+    (function () {
+      var S = {"en": {"title": "Your free week | NudoIQ", "h1": "Start your free week", "sub": "No card. It stops after 7 days and nothing is charged. Staying is $49.99 a month.", "button": "Start free week", "working": "Starting", "done_h1": "Your week has started", "done_steps": ["Install or open NudoIQ.", "Use the same email as before.", "Open Relay and press START."], "install_button": "Install NudoIQ", "used_h1": "This link was already used", "used_body": "Each link works one time. You can subscribe for $49.99 a month.", "bad_h1": "This link doesn't work", "bad_body": "It may have expired. Reply to our email for help.", "pay_button": "Subscribe, $49.99 a month"}, "es": {"title": "Tu semana gratis | NudoIQ", "h1": "Empieza tu semana gratis", "sub": "Sin tarjeta. Se detiene a los 7 días y no se cobra nada. Si te quedas, son $49.99 al mes.", "button": "Empezar semana gratis", "working": "Empezando", "done_h1": "Tu semana empezó", "done_steps": ["Instala o abre NudoIQ.", "Usa el mismo correo de antes.", "Abre Relay y presiona START."], "install_button": "Instalar NudoIQ", "used_h1": "Este enlace ya se usó", "used_body": "Cada enlace sirve una vez. Puedes suscribirte por $49.99 al mes.", "bad_h1": "Este enlace no funciona", "bad_body": "Puede haber vencido. Responde nuestro correo y te ayudamos.", "pay_button": "Suscribirme, $49.99 al mes"}};
+      var es = /[?&]lang=es/.test(location.search), t = S[es ? "es" : "en"], $ = function (i) { return document.getElementById(i); };
+      var tok = location.hash.slice(1), go = $("go"), cta = $("cta");
+      if (es) document.documentElement.lang = "es";
+      document.title = t.title; $("h").textContent = t.h1; $("p").textContent = t.sub; go.textContent = t.button;
+      function show(h, p, label, url) {
+        $("h").textContent = h; $("p").textContent = p || ""; $("p").hidden = !p; go.hidden = true;
+        cta.hidden = !label; if (label) { cta.textContent = label; cta.href = url; }
+      }
+      function bad() { show(t.bad_h1, t.bad_body); }
+      if (!/^[A-Za-z0-9_-]{32,64}$/.test(tok)) return bad();
+      go.addEventListener("click", function () {
+        go.disabled = true; go.textContent = t.working;
+        fetch("https://rxyuzshudfqgtmqenipi.supabase.co/rest/v1/rpc/nq_comeback_redeem", { method: "POST",
+          headers: { "Content-Type": "application/json", apikey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ4eXV6c2h1ZGZxZ3RtcWVuaXBpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgyNTY1MzQsImV4cCI6MjA5MzgzMjUzNH0.Gc8UJdtwNFN1n8yNUE3Brs44KWkAe6deUHq0ysKhYdM", Authorization: "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ4eXV6c2h1ZGZxZ3RtcWVuaXBpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgyNTY1MzQsImV4cCI6MjA5MzgzMjUzNH0.Gc8UJdtwNFN1n8yNUE3Brs44KWkAe6deUHq0ysKhYdM" },
+          body: JSON.stringify({ p_token: tok }) })
+          .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+          .then(function (r) {
+            if (r.result === "ok") {
+              show(t.done_h1, "", t.install_button, "https://chromewebstore.google.com/detail/nudoiq/bjilnjgfdndecmamphkkcpplfmniocgk?utm_source=nudoiq&utm_medium=email&utm_campaign=comeback");
+              t.done_steps.forEach(function (x) { var li = document.createElement("li"); li.textContent = x; $("steps").appendChild(li); });
+              $("steps").hidden = false;
+            } else if (r.result === "used") show(t.used_h1, t.used_body, t.pay_button, "https://buy.stripe.com/7sY28s0v1ghnczSbyfao803");
+            else bad();
+          })
+          .catch(function () { go.disabled = false; go.textContent = t.button; });
+      });
+    })();
+  </script>
+</body>
+</html>
