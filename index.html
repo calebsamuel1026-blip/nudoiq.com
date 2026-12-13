@@ -570,6 +570,8 @@
   .flinks{display:flex;gap:24px;flex-wrap:wrap}
   .flinks a{text-decoration:none;color:var(--ink-4);font-size:14px;padding:6px 0;display:inline-block}
   .flinks a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+  /* 2026-12-13 Clarity friction pass: 34px footer tap targets on phones (44px target). */
+  @media (pointer:coarse){.flinks:not(.fguides) a{padding:12px 0}}
   .fguides{margin-top:14px}
   .motion{display:flex;align-items:center;gap:12px;margin-top:26px;font-size:13.5px;color:var(--ink-4)}
   .sw{appearance:none;-webkit-appearance:none;width:44px;height:25px;border-radius:var(--rp);
@@ -681,7 +683,7 @@
   .pfeat figcaption{margin-top:18px;font-size:15px;color:var(--g3)}
   .pfeat .pscore{color:var(--ink);font-weight:600}
   .pfeat .pdot{margin:0 6px}
-  .plink{display:inline-block;margin-top:14px;font-size:15px;color:var(--blue);text-decoration:none;font-weight:500}
+  .plink{display:inline-block;margin-top:2px;padding:12px 0;font-size:15px;color:var(--blue);text-decoration:none;font-weight:500}
   .plink:hover{text-decoration:underline}
   @media (max-width:820px){
     .proof-in{padding:34px 24px 36px}
