@@ -521,7 +521,7 @@ ${FOOT}`;
     const re = new RegExp(`  <url>\\n    <loc>${loc.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')}</loc>[\\s\\S]*?</url>\\n`);
     // An existing entry only gets its lastmod refreshed, so hreflang links and other children added by the
     // Spanish/Russian twin builders survive a rebuild (2026-10-16).
-    xml = re.test(xml) ? xml.replace(re, (m) => m.replace(/<lastmod>[^<]*<\/lastmod>/, `<lastmod>${lastmod(s)}</lastmod>`))
+    xml = re.test(xml) ? xml.replace(re, (m) => m.replace(/<lastmod>([^<]*)<\/lastmod>/, (_, d) => `<lastmod>${d > lastmod(s) ? d : lastmod(s)}</lastmod>`))
       : xml.replace('</urlset>', entry + '</urlset>');
   }
   fs.writeFileSync(file, xml);

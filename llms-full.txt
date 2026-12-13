@@ -61,12 +61,12 @@ NudoIQ also publishes Amazon Relay lane rates from loads its users saw on the Am
 
 ---
 
-# How the Amazon Relay Load Board Works
+# Amazon Relay load board: how it works and how long loads last
 
 URL: https://nudoiq.com/amazon-relay-load-board/
-Published: 2026-09-20. Last updated: 2026-10-16.
+Published: 2026-09-20. Last updated: 2026-12-13.
 
-Short answer: The Amazon Relay load board, at relay.amazon.com, is where approved carriers find and book Amazon freight. It's open 24/7 and free to search and book, with filters for equipment, load type, radius, trip length and time windows.
+Short answer: The Amazon Relay load board is at relay.amazon.com. It lists Amazon freight 24 hours a day, 7 days a week. Carriers with a Relay account search and book there. It is free, with no brokerage fees.
 
 ## What the Load Board Is
 
@@ -74,11 +74,30 @@ The Amazon Relay load board is your direct connection to loads that Amazon Logis
 
 When you sign in, you see a list of loads posted that day. Each load card shows the pickup location, delivery location, the load type, the posted rate, and other details you need to decide whether to book it.
 
-## Why Loads Vanish So Quickly
+## How long do Amazon Relay loads stay on the board?
 
-Good loads disappear within seconds of posting because the board attracts many active carriers watching for work. The moment a profitable load lands, multiple carriers see it at once and one of them books it first. This is why many carriers refresh the load board constantly: they're trying to catch good loads before anyone else does.
+For the typical load in our data, hours. Of 1,807 loads NudoIQ users saw leave the Relay board (July 7 to October 5, 2026):
 
-A manual refresh means you walk away, come back, hit reload, and check what's new. But if you step away for five minutes, you miss dozens of refreshes and all the loads that posted in that window. That's why carriers use [refreshers](https://nudoiq.com/amazon-relay-auto-refresh/) and [auto-booker extensions](https://nudoiq.com/amazon-relay-auto-booker/) to stay in the competition.
+- Median time on the board: 1.8 hours.
+- 37% were gone within 30 minutes of first being seen.
+- 42% were still posted after 4 hours.
+
+Prices moved too. 57% were raised at least once while posted, and 29% were cut.
+
+Leaving the board does not prove a booking, and some loads were posted before we first saw them. The data is also 84% Tennessee, so it is not a national average. Full numbers: [Amazon Relay rates data](https://nudoiq.com/amazon-relay-rates/).
+
+## What else the board does
+
+[Amazon's updated board page](https://relay.amazon.com/blog/how-to-use-amazon-relays-load-board) (October 30, 2026) says the board is free, with no brokerage fees and thousands of loads across the US at any time. It also:
+
+- Refreshes new spot freight matches every 30 seconds.
+- Recommends loads from your past searches and booking history.
+- Suggests replacements for cancelled loads, and reloads for return or onward trips.
+- Offers a list of pickup times on some spot loads.
+- Lets you name your own price on some spot loads. Relay Assistant, Amazon's AI chat tool, checks it right away and may approve or counter.
+- Sends opt-in email alerts for new loads that match your criteria.
+
+Amazon says high-performing carriers get first access to posted loads.
 
 ## Reading a Load Card
 
@@ -104,12 +123,9 @@ Amazon sets the rate for each load based on several factors: the season, the tim
 
 This means two identical lanes can pay completely different amounts depending on when they post. Understanding that rates move with demand, and not taking it personally when a rate looks low, is part of the business.
 
-## Refreshing and Staying Competitive
+## Refreshing and alerts
 
-Manual refreshing works if you're sitting at your computer all day, but most owner-operators can't camp on the load board. Refreshing every 30 seconds by hand isn't practical. A [refresh extension](https://nudoiq.com/amazon-relay-auto-refresh/) solves this by automating the reload on an interval you set.
-
-
-Once you have a refresher running, you can set an alert to ping you when a load matching your rules posts, or use a search highlight to spot matching loads visually, or set up an auto-booker to book them for you automatically if you've set a profit floor and max-books cap.
+Amazon's own board refreshes new spot freight matches every 30 seconds. A [refresh extension](https://nudoiq.com/amazon-relay-auto-refresh/) reloads on the interval you set and can alert you when a load matches your rules. An [auto booker](https://nudoiq.com/amazon-relay-auto-booker/) can book matches for you, within the limits you set.
 
 ## Load Types and Booking Methods
 
@@ -145,13 +161,9 @@ To use the load board, you need a carrier account with Amazon Relay. That requir
 
 Once you're approved, log in at relay.amazon.com, sign in with your carrier credentials, and you'll see the load board. From there, the board is yours to use as-is, or you can add a [refresher extension](https://nudoiq.com/amazon-relay-auto-refresh/) or [booking tool](https://nudoiq.com/amazon-relay-auto-booker/) to work smarter.
 
-## Better Load Board Decisions with NudoIQ
+## Work the board with NudoIQ
 
-Managing the Relay load board by hand (refreshing, reading rates, judging whether a load is worth it, and handling disputes) takes time and focus. NudoIQ automates the refresh, surfaces rate history, calculates profit, and drafts dispute letters for you.
-
-The extension runs inside the board tab in your signed-in browser and works on desktop Chrome with an English or Spanish interface. It costs $49.99 a month for every feature. Try it free for 7 days. No card required. Only $49.99 after the trial is over. Cancel anytime from your Stripe portal.
-
-Used by 300+ carriers and rated 5.0 on the Chrome Web Store, NudoIQ is built to work the way you work. Start free for seven days, see what it does, and cancel if it's not for you.
+NudoIQ runs inside your Relay board tab in Chrome. It refreshes on the interval you set, alerts you on matches, shows what a lane has paid, and works out net profit per load. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
 
 ## Frequently asked questions
 
@@ -161,8 +173,8 @@ Loads post throughout the day as Amazon needs freight moved. There's no set time
 ### Can I book Amazon loads from a third-party load board?
 No. Amazon only posts loads on the Relay load board. Brokers and third-party platforms don't carry Amazon freight. You must use relay.amazon.com to find and book Amazon work.
 
-### Why do good Amazon Relay loads get booked so fast?
-Many Relay carriers watch the same load board. When a profitable load posts, multiple carriers see it in the same second. The fastest person to click gets it. This is why carriers use refresher extensions: to reload the board automatically instead of by hand, so they see good loads sooner.
+### How long does a load stay on the Amazon Relay board?
+In our data, the median load stayed posted 1.8 hours. 37% left the board within 30 minutes of first being seen, and 42% were still up after 4 hours. That covers 1,807 loads, mostly Tennessee. Leaving the board does not prove a booking. See the [rates data](https://nudoiq.com/amazon-relay-rates/).
 
 ### How do I know if an Amazon Relay rate is good?
 Rates vary by lane, time of day, season, and volume. The same route can pay very differently hour to hour. The best way to judge a rate is to track what that lane has paid over the past 90 days, calculate your net profit after all costs (driver pay, fuel, maintenance, deadhead), and set a profit floor: don't book loads that don't clear it. [Lane Intelligence tools](https://nudoiq.com/amazon-relay-auto-refresh/) show you the history; a [profit calculator](https://nudoiq.com/amazon-relay-auto-booker/) shows you the net dollars.
@@ -184,7 +196,7 @@ Use the equipment type and trailer status filters so you only see loads your tra
 # What Is Amazon Relay?
 
 URL: https://nudoiq.com/what-is-amazon-relay/
-Published: 2026-09-20. Last updated: 2026-10-16.
+Published: 2026-09-20. Last updated: 2026-12-13.
 
 Short answer: Amazon Relay is Amazon's platform for carriers to find and book Amazon freight. Approved carriers book spot loads, blocks and short-term contracts, or post availability with Post A Truck. Amazon pays weekly and grades carriers on a performance score.
 
@@ -230,7 +242,7 @@ Amazon tenders loads only through the Relay [load board](https://nudoiq.com/amaz
 There are four main ways to find work on Relay:
 
 ### The Load Board
-Browse one-way and round-trip loads instantly. You see the posted rate, origin, destination, and estimated pick-up time before you commit. Book immediately if it fits your route and profit requirements. Good loads book within seconds, which is why [auto-refresh tools](https://nudoiq.com/amazon-relay-auto-refresh/) and browser extensions exist.
+Browse one-way and round-trip loads instantly. You see the posted rate, origin, destination, and estimated pick-up time before you commit. Book immediately if it fits your route and profit requirements. In [our data](https://nudoiq.com/amazon-relay-rates/), 37% of loads left the board within 30 minutes of first being seen, which is why [auto-refresh tools](https://nudoiq.com/amazon-relay-auto-refresh/) and browser extensions exist.
 
 ### Blocks
 A chunk of time you reserve trucks and drivers for Relay. Amazon pays for the block even if it doesn't use the full block.
@@ -539,7 +551,7 @@ Yes. If you frequently haul high-value freight, ask your broker to increase your
 # Amazon Relay for Box Trucks
 
 URL: https://nudoiq.com/amazon-relay-box-truck/
-Published: 2026-09-20. Last updated: 2026-10-16.
+Published: 2026-09-20. Last updated: 2026-12-13.
 
 Short answer: Amazon Relay accepts 16 ft and 26 ft dock-height box trucks with a working tuck-under liftgate, but not cargo vans. Box truck carriers need a DOT number active at least 180 days, a valid MC number and Relay's insurance minimums.
 
@@ -571,7 +583,7 @@ Amazon doesn't publish how box truck volume or pay compares with tractor-trailer
 
 When you log into the [Amazon Relay load board](https://nudoiq.com/amazon-relay-load-board/), you'll filter by equipment type. Set the equipment type filter to the box truck size you run, and the board shows only loads that your equipment can haul.
 
-Good loads disappear in seconds. This is why many box truck carriers use [auto-refresh tools](https://nudoiq.com/amazon-relay-auto-refresh/) or [auto-booking extensions](https://nudoiq.com/best-amazon-relay-extensions/):
+Many box truck carriers use [auto-refresh tools](https://nudoiq.com/amazon-relay-auto-refresh/) or [auto-booking extensions](https://nudoiq.com/best-amazon-relay-extensions/):
 
 - **Refresher Extension**: Automatically reload the board on an interval you set so you see new loads sooner.
 - **Alert Mode**: Get an alert when a load that meets your minimums appears.
@@ -677,7 +689,7 @@ Depends on your location. If you're near a major Amazon distribution center, loa
 # How Much Does Amazon Relay Pay?
 
 URL: https://nudoiq.com/how-much-does-amazon-relay-pay/
-Published: 2026-09-20. Last updated: 2026-10-23.
+Published: 2026-09-20. Last updated: 2026-12-13.
 
 Short answer: Amazon Relay pay varies by load, and Amazon does not publish typical rates. Each rate includes a base rate, a fuel surcharge and tolls. Amazon pays weekly, and loads finished by 11:59 pm Saturday are paid the following Friday.
 
@@ -706,7 +718,7 @@ Your grade changes access, not the posted price. Amazon gives A+, A and B+ carri
 How much freight is on the board that day affects what you see and what it pays. Amazon doesn't publish day-of-week or hour-by-hour patterns.
 
 **Booking Timing**
-The moment a good load posts, it typically books within seconds. If you're not actively refreshing or using an auto-refresh tool, you'll miss premium loads and see older, less attractive freight. This is why [auto-refresh extensions](https://nudoiq.com/amazon-relay-auto-refresh/) are widespread among Relay carriers.
+In [our data](https://nudoiq.com/amazon-relay-rates/), 37% of loads left the board within 30 minutes of first being seen. This is why [auto-refresh extensions](https://nudoiq.com/amazon-relay-auto-refresh/) are widespread among Relay carriers.
 
 ## Why the Same Lane Pays Differently Hour to Hour
 
@@ -1398,7 +1410,7 @@ Amazon doesn't publish a cancellation fee, and the Relay FAQ says nothing about 
 # Best Amazon Relay auto booker and refresher extensions (2026)
 
 URL: https://nudoiq.com/best-amazon-relay-extensions/
-Published: 2026-09-20. Last updated: 2026-10-23.
+Published: 2026-09-20. Last updated: 2026-12-13.
 
 Short answer: For booking at your own net profit floor, the Amazon Relay extension to use is NudoIQ, which adds net profit per load and scorecard dispute letters for $49.99 a month. The other main extensions are LoadFetcher and Rocket Relay.
 
@@ -1436,15 +1448,23 @@ Auto booking, net profit and free trials in one table: [NudoIQ vs LoadFetcher](h
 
 ### Rocket Relay and Rocket Pro
 
-[Rocket Relay](https://nudoiq.com/rocket-relay-alternative/), from West Wanted (listed as Relay Auto Booker Refresher Rocket Pro), advertises auto-refresh, alerts, FastBook, Pro auto-booking by payout and $/mile, and Post A Truck tools. Not listed: a net profit floor after your costs, net profit per load or scorecard dispute letters (checked October 9, 2026).
+Rocket Relay, from West Wanted (listed as Relay Auto Booker Refresher Rocket Pro), advertises auto-refresh, alerts, FastBook, Pro auto-booking by payout and $/mile, and Post A Truck tools. Not listed: a net profit floor after your costs, net profit per load or scorecard dispute letters (checked October 9, 2026). Rocket Pro is the same extension, and its 7-day Pro trial asks for a card, per its FAQ (checked October 9, 2026).
 
 ### SwiftRelay and FlashRelay
 
-[SwiftRelay](https://nudoiq.com/swiftrelay-alternative/), from Premier IT Solutions, refreshes the board, and auto-books on its Pro plan and up. FlashRelay lists auto booking and Telegram alerts. Its most-used Chrome Web Store listing was last updated December 3, 2024 (version 2024.5.9, checked October 16, 2026). Neither lists a net profit floor, net profit per load or scorecard dispute letters (SwiftRelay checked October 9, 2026, FlashRelay October 5, 2026).
+SwiftRelay, from Premier IT Solutions, refreshes the board, and auto-books on its Pro plan and up. FlashRelay lists auto booking and Telegram alerts. Its most-used Chrome Web Store listing was last updated December 3, 2024 (version 2024.5.9, checked October 16, 2026). Neither lists a net profit floor, net profit per load or scorecard dispute letters (SwiftRelay checked October 9, 2026, FlashRelay October 5, 2026).
 
 ### Cardamon
 
-[Cardamon](https://nudoiq.com/cardamon-alternative/), from Cardamon Inc., lists auto-refresh, load filters, payout-change alerts and Pro auto-booking. Not listed: a net profit floor after your costs, net profit per load or scorecard dispute letters (checked October 16, 2026).
+Cardamon, from Cardamon Inc., lists auto-refresh, load filters, payout-change alerts and Pro auto-booking. Not listed: a net profit floor after your costs, net profit per load or scorecard dispute letters (checked October 16, 2026).
+
+### RGD
+
+RGD, from Rolling Global Digital, refreshes the board and auto-books by your filters on paid plans. Lists Multi Booking, Board Intelligence Mode and a 7-day no-card trial. Not listed: a net profit floor, net profit per load or scorecard dispute letters (checked December 13, 2026).
+
+### EasyRelay
+
+EasyRelay, from Easy Relay LLC, lists auto-refresh, rate-change notifications, Fast Book (double-click booking), backhaul, Post a Truck and Telegram trip alerts. Not listed: automatic booking, net profit per load, lane rate history or scorecard dispute letters (checked December 13, 2026).
 
 ### NudoIQ
 
@@ -2116,7 +2136,7 @@ The FMCSA Vehicle Inspection File is updated daily and covers a rolling three-ye
 # Amazon Relay box truck loads: how to find and book them
 
 URL: https://nudoiq.com/amazon-relay-box-truck-loads/
-Published: 2026-10-02. Last updated: 2026-10-29.
+Published: 2026-10-02. Last updated: 2026-12-13.
 
 Short answer: Find Amazon Relay box truck loads by filtering the load board by equipment, posting your truck with Post A Truck, or booking box truck contracts. They're for 16 ft and 26 ft dock-height box trucks with a working tuck-under liftgate.
 
@@ -2204,7 +2224,7 @@ Pay varies by lane, timing and equipment, and Amazon doesn't publish typical box
 
 ## Why do box truck loads disappear so fast?
 
-Good loads on the Relay board get booked within seconds because a lot of carriers watch the same filters. Amazon also shows new spot loads to A+, A and B+ carriers first, at staggered times. By the time you reload by hand, a clean round trip near you can already be gone.
+Amazon shows new spot loads to A+, A and B+ carriers first, at staggered times. By the time you reload by hand, a clean round trip near you can already be gone.
 
 What helps:
 
@@ -3508,7 +3528,7 @@ Amazon says discounts are available for renting box trucks and tractors for a lo
 # Amazon Relay rates by lane (NudoIQ board data)
 
 URL: https://nudoiq.com/amazon-relay-rates/
-Published: 2026-10-05. Last updated: 2026-10-23.
+Published: 2026-10-05. Last updated: 2026-12-13.
 
 Short answer: One-way loads on Amazon Relay had a median final board price of $420 ($2.90 per mile, 161-mile median trip). NudoIQ users saw 4,066 loads from July 7 to October 5, 2026. 57% of loads were raised in price while posted.
 
@@ -3536,7 +3556,7 @@ One-way loads from Tennessee to Tennessee had a median final board price of $386
 
 ## Amazon Relay rates: Tennessee to Kentucky (TN to KY)
 
-URL: https://nudoiq.com/amazon-relay-rates/tn-to-ky/
+URL: https://nudoiq.com/amazon-relay-rates/#lanes
 
 One-way loads from Tennessee to Kentucky had a median final board price of $552 ($2.81 per mile). NudoIQ users saw 662 loads from July 7 to October 5, 2026. 74% of loads were raised in price while posted.
 
@@ -3548,7 +3568,7 @@ One-way loads from Tennessee to Kentucky had a median final board price of $552 
 
 ## Amazon Relay rates: Tennessee to Georgia (TN to GA)
 
-URL: https://nudoiq.com/amazon-relay-rates/tn-to-ga/
+URL: https://nudoiq.com/amazon-relay-rates/#lanes
 
 One-way loads from Tennessee to Georgia had a median final board price of $400 ($2.80 per mile). NudoIQ users saw 356 loads from July 7 to October 5, 2026. 59% of loads were raised in price while posted.
 
@@ -3560,7 +3580,7 @@ One-way loads from Tennessee to Georgia had a median final board price of $400 (
 
 ## Amazon Relay rates: Tennessee to Virginia (TN to VA)
 
-URL: https://nudoiq.com/amazon-relay-rates/tn-to-va/
+URL: https://nudoiq.com/amazon-relay-rates/#lanes
 
 One-way loads from Tennessee to Virginia had a median final board price of $537 ($2.94 per mile). NudoIQ users saw 181 loads from July 25 to October 4, 2026. 78% of loads were raised in price while posted.
 
@@ -3572,7 +3592,7 @@ One-way loads from Tennessee to Virginia had a median final board price of $537 
 
 ## Amazon Relay rates: Tennessee to Alabama (TN to AL)
 
-URL: https://nudoiq.com/amazon-relay-rates/tn-to-al/
+URL: https://nudoiq.com/amazon-relay-rates/#lanes
 
 One-way loads from Tennessee to Alabama had a median final board price of $465 ($3.01 per mile). NudoIQ users saw 136 loads from July 25 to October 5, 2026. 49% of loads were raised in price while posted.
 
@@ -3584,7 +3604,7 @@ One-way loads from Tennessee to Alabama had a median final board price of $465 (
 
 ## Amazon Relay rates: Tennessee to North Carolina (TN to NC)
 
-URL: https://nudoiq.com/amazon-relay-rates/tn-to-nc/
+URL: https://nudoiq.com/amazon-relay-rates/#lanes
 
 One-way loads from Tennessee to North Carolina had a median final board price of $407 ($1.98 per mile). NudoIQ users saw 74 loads from July 7 to October 5, 2026. 66% of loads were raised in price while posted.
 
@@ -3715,596 +3735,6 @@ Yes. The NudoIQ interface is in English and Spanish.
 
 ### Is NudoIQ affiliated with Amazon?
 No. NudoIQ is an independent extension and is not affiliated with or endorsed by Amazon. It runs in your own signed-in Relay tab and never asks for your Amazon password.
-
----
-
-# Rocket Relay alternative: NudoIQ vs Rocket Pro for the Amazon Relay load board
-
-URL: https://nudoiq.com/rocket-relay-alternative/
-Published: 2026-10-10. Last updated: 2026-10-14.
-
-Short answer: For loads booked only when they clear your minimum net profit after your own costs, NudoIQ is the Rocket Relay alternative. It also drafts scorecard dispute letters. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
-
-## What is a good Rocket Relay alternative?
-
-NudoIQ, if you want loads booked by net profit, after your own costs. It [refreshes the board and books the loads that clear your number](https://nudoiq.com/amazon-relay-auto-refresh/).
-
-## How does NudoIQ compare to Rocket Relay?
-
-Side by side, with the source for every Rocket Relay fact.
-
-Updated October 2026
-
-From each Chrome Web Store listing and website, checked October 9, 2026. Dash: not on Rocket Relay's listing or website. We did not test their product. Spot an error? [Tell us on the contact page](https://nudoiq.com/support/).
-
-| Feature | NudoIQ | Rocket Relay |
-|---|---|---|
-| AutoBook at Min Net Profit | Yes | Not listed |
-| Net profit per load | Yes | Not listed |
-| Lane price history | Yes | Not listed |
-| Backhaul search | Yes | Not listed |
-| Scorecard dispute letters | Yes | Not listed |
-| Telegram load alerts | Yes | Not listed |
-| Contract offers | Yes | Not listed |
-| 7-day free trial, no card | Yes | Not listed |
-
-### Everything in NudoIQ
-
-Also included, in the same NudoIQ subscription.
-
-- Auto-refresh the load board
-- New-load and price-up alerts
-- One-tap booking
-- Post a Truck
-- Works in Spanish
-- Hide promoted loads and truck-posting pop-ups
-
-### Sources
-
-1. NudoIQ extension for Amazon Relay, and [nudoiq.com/get/](https://nudoiq.com/get/)
-2. Rocket Relay Chrome Web Store listing ([chromewebstore.google.com/detail/kcnegnbacaohnhpmeckfakhlnahliklf](https://chrome.google.com/webstore/detail/kcnegnbacaohnhpmeckfakhlnahliklf)), v9.0.2, updated July 30, 2026, checked October 9, 2026
-3. Rocket Relay website, [rocketrelaybooker.com](https://rocketrelaybooker.com/) (home, pricing, tools and FAQ pages), checked October 9, 2026
-
-Rocket Relay is a trademark of its owner, used here only to name and compare two Amazon Relay extensions. NudoIQ is not affiliated with Rocket Relay or with Amazon.
-
-To see how NudoIQ compares with Rocket Relay and five other Relay extensions on auto-booking, alerts and price, read [the full comparison](https://nudoiq.com/why-nudoiq/).
-
-## What is Rocket Relay?
-
-Rocket Relay is a browser extension for the Amazon Relay load board, published by West Wanted, per its store listing checked October 9, 2026.
-
-## Does Rocket Relay auto book loads?
-
-Yes, on its Pro plan, by your filters such as payout and price per mile (checked October 9, 2026). [NudoIQ's AutoBook](https://nudoiq.com/amazon-relay-auto-booker/) books only loads that clear your minimum net profit, after your own costs.
-
-## What does NudoIQ do that Rocket Relay doesn't list?
-
-Three things, none on Rocket Relay's listing or website as of October 9, 2026.
-
-- **Net profit floor:** AutoBook books only loads that clear your Min Net Profit.
-- **Net profit on every load:** net dollars and $/mile after the costs you enter.
-- **[Scorecard dispute letters](https://nudoiq.com/amazon-relay-scorecard/):** drafted for you. You review and send. Amazon decides.
-
-## Who NudoIQ fits best
-
-- You want loads booked for you, only the ones that clear your minimum net profit.
-- You want to see what each load nets before you take it.
-- You fight scorecard violations and want the dispute letter drafted for you.
-
-Not sure? Try NudoIQ 7 days free. If it doesn't fit how you book, switch back.
-
-[Try NudoIQ 7 days free](https://nudoiq.com/get/)
-
-## How do you switch from Rocket Relay to NudoIQ?
-
-Turn off Rocket Relay, add NudoIQ from the Chrome Web Store, [open the Relay load board](https://nudoiq.com/amazon-relay-load-board/) and press START. Your Relay login doesn't change.
-
-## Rocket Relay alternative FAQ
-
-### What is Rocket Relay?
-Rocket Relay is a browser extension for Amazon Relay, published by West Wanted (checked October 9, 2026). NudoIQ is a separate one, with AutoBook at your minimum net profit.
-
-### Is Rocket Relay a Chrome extension?
-Yes, it installs from the Chrome Web Store. NudoIQ is a separate Chrome extension. If you try both, run one load board extension at a time so they don't clash.
-
-### Does Rocket Relay have a free trial?
-Yes, a 7-day Pro trial. Its FAQ says you add a card to start (checked October 9, 2026). NudoIQ's trial includes AutoBook. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
-
-### Does Rocket Relay auto book loads?
-Yes, on its Pro plan, by your filters such as payout and price per mile (checked October 9, 2026). NudoIQ's AutoBook books only loads that clear your minimum net profit.
-
-### Is Rocket Relay a refresher or an auto booker?
-Both. Its listing names auto-refresh and Auto-book, with Auto-book on Pro (checked October 9, 2026). NudoIQ does both too, and AutoBook books only loads that clear your minimum net profit.
-
-### Is Rocket Pro the same as Rocket Relay?
-Yes, Rocket Pro is the Rocket Relay extension. Its store listing is named Relay Auto Booker Refresher Rocket Pro. Pro is also its paid plan's name (checked October 9, 2026).
-
-### What is Rocket Relay Post Truck Manager?
-A separate Chrome Web Store listing for Post a Truck orders, from Tasiev LLC, not West Wanted (checked October 9, 2026). NudoIQ has One-Click Post A Truck under each load.
-
-### Can I switch from Rocket Relay to NudoIQ?
-Yes, in a few minutes. Turn off or remove Rocket Relay, add NudoIQ from the Chrome Web Store and start your 7 days free. Your Relay login stays the same.
-
-### Is NudoIQ or Rocket Relay made by Amazon?
-No. NudoIQ is an independent product by Sami Enterprises LLC, not affiliated with, endorsed or sponsored by Amazon. Rocket Relay is published by West Wanted.
-
-### Does NudoIQ work in Spanish?
-Yes. NudoIQ's buttons and banners on the load board work in English and Spanish. Telegram messages are in English.
-
-### How does NudoIQ decide which loads to book?
-Only loads that clear your Min Net Profit and it can fully price, up to your Max books. Alert mode just alerts. See [what happens if you cancel a load](https://nudoiq.com/amazon-relay-cancel-load/).
-
-
-
----
-
-# Swift Relay alternative: NudoIQ vs SwiftRelay for the Amazon Relay load board
-
-URL: https://nudoiq.com/swiftrelay-alternative/
-Published: 2026-10-10. Last updated: 2026-10-14.
-
-Short answer: For loads booked only when they clear your minimum net profit after your own costs, NudoIQ is the SwiftRelay alternative. It also drafts scorecard dispute letters. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
-
-## What is a good Swift Relay alternative?
-
-NudoIQ, if you want loads booked by net profit, after your own costs. It [refreshes the board and books the loads that clear your number](https://nudoiq.com/amazon-relay-auto-refresh/).
-
-## How does NudoIQ compare to Swift Relay?
-
-Side by side, with the source for every SwiftRelay fact.
-
-Updated October 2026
-
-From each Chrome Web Store listing and website, checked October 9, 2026. Dash: not on SwiftRelay's listing or website. We did not test their product. Spot an error? [Tell us on the contact page](https://nudoiq.com/support/).
-
-| Feature | NudoIQ | SwiftRelay |
-|---|---|---|
-| AutoBook at Min Net Profit | Yes | Not listed |
-| Net profit per load | Yes | Not listed |
-| Lane price history | Yes | Not listed |
-| Backhaul search | Yes | Not listed |
-| Post a Truck | Yes | Not listed |
-| Scorecard dispute letters | Yes | Not listed |
-| Telegram load alerts | Yes | Not listed |
-| Contract offers | Yes | Not listed |
-| Works in Spanish | Yes | Not listed |
-
-### Everything in NudoIQ
-
-Also included, in the same NudoIQ subscription.
-
-- Auto-refresh the load board
-- One-tap booking
-- 7-day free trial, no card
-- Hide promoted loads and truck-posting pop-ups
-
-### Sources
-
-1. NudoIQ extension for Amazon Relay, and [nudoiq.com/get/](https://nudoiq.com/get/)
-2. SwiftRelay Chrome Web Store listing for Amazon Relay ([chromewebstore.google.com/detail/oognmcankfkicedjeafnkffonabmbaaj](https://chrome.google.com/webstore/detail/oognmcankfkicedjeafnkffonabmbaaj)), v4.4.12, updated June 15, 2025, checked October 9, 2026
-3. [swiftrelay.io](https://swiftrelay.io/) home page (plans and FAQ) and Amazon Relay auto booker page, checked October 9, 2026
-4. [swiftrelay.io](https://swiftrelay.io/swiftrelay-vs-alternatives), SwiftRelay vs Other Amazon Relay Auto Bookers page, checked October 9, 2026
-
-SwiftRelay is a trademark of its owner, used here only to name and compare two Amazon Relay extensions. NudoIQ is not affiliated with SwiftRelay or with Amazon.
-
-To see how NudoIQ compares with SwiftRelay and five other Relay extensions on auto-booking, alerts and price, read [the full comparison](https://nudoiq.com/why-nudoiq/).
-
-## What is SwiftRelay?
-
-SwiftRelay is a Chrome extension for the Amazon Relay load board, published by Premier IT Solutions, per its store listing checked October 9, 2026.
-
-## Does Swift Relay auto book loads?
-
-Yes, on its Pro and Enterprise plans, not on Lite, per its FAQ (checked October 9, 2026). [NudoIQ's AutoBook](https://nudoiq.com/amazon-relay-auto-booker/) books only loads that clear your minimum net profit, after your own costs.
-
-## What does NudoIQ do that Swift Relay doesn't list?
-
-Three things, none on SwiftRelay's listing or website as of October 9, 2026.
-
-- **Net profit floor:** AutoBook books only loads that clear your Min Net Profit.
-- **Net profit on every load:** net dollars and $/mile after the costs you enter.
-- **[Scorecard dispute letters](https://nudoiq.com/amazon-relay-scorecard/):** drafted for you. You review and send. Amazon decides.
-
-## Who NudoIQ fits best
-
-- You want loads booked for you, only the ones that clear your minimum net profit.
-- You want to see what each load nets before you take it.
-- You fight scorecard violations and want the dispute letter drafted for you.
-
-Not sure? Try NudoIQ 7 days free. If it doesn't fit how you book, switch back.
-
-[Try NudoIQ 7 days free](https://nudoiq.com/get/)
-
-## How do you switch from Swift Relay to NudoIQ?
-
-Turn off or remove SwiftRelay, add NudoIQ from the Chrome Web Store, [open the Relay load board](https://nudoiq.com/amazon-relay-load-board/) and press START. Your Relay login doesn't change.
-
-## Swift Relay alternative FAQ
-
-### What is SwiftRelay?
-SwiftRelay is a Chrome extension for Amazon Relay, published by Premier IT Solutions (checked October 9, 2026). NudoIQ is a separate one, with AutoBook at your minimum net profit.
-
-### Is Swift Relay a Chrome extension?
-Yes, it installs from the Chrome Web Store. NudoIQ is a separate Chrome extension. If you try both, run one load board extension at a time so they don't clash.
-
-### Does SwiftRelay have a free trial?
-Yes, a 7-day trial that starts on first use, with no checkout (checked October 9, 2026). NudoIQ's trial includes AutoBook. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
-
-### Does Swift Relay auto book loads?
-Yes, on its Pro and Enterprise plans. Its FAQ says Lite does not (checked October 9, 2026). NudoIQ's AutoBook books only loads that clear your minimum net profit.
-
-### Is it SwiftRelay or Swift Relay?
-It's SwiftRelay, one word, often searched as Swift Relay. Its Chrome Web Store listing is published by Premier IT Solutions (checked October 9, 2026).
-
-### Can I switch from Swift Relay to NudoIQ?
-Yes, in a few minutes. Turn off or remove SwiftRelay, add NudoIQ from the Chrome Web Store and start your 7 days free. Your Relay login stays the same.
-
-### Is NudoIQ or SwiftRelay made by Amazon?
-No. NudoIQ is an independent product by Sami Enterprises LLC, not affiliated with, endorsed or sponsored by Amazon. SwiftRelay is published by Premier IT Solutions.
-
-### Does NudoIQ work in Spanish?
-Yes. NudoIQ's buttons and banners on the load board work in English and Spanish. Telegram messages are in English. SwiftRelay's listing language is English (checked October 9, 2026).
-
-### How does NudoIQ decide which loads to book?
-Only loads that clear your Min Net Profit and it can fully price, up to your Max books. Alert mode just alerts. See [what happens if you cancel a load](https://nudoiq.com/amazon-relay-cancel-load/).
-
-
-
----
-
-# RGD Auto Booker alternative: NudoIQ vs RGD for the Amazon Relay load board
-
-URL: https://nudoiq.com/rgd-alternative/
-Published: 2026-10-10. Last updated: 2026-10-14.
-
-Short answer: For loads booked only when they clear your minimum net profit after your own costs, NudoIQ is the RGD alternative. It also drafts scorecard dispute letters. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
-
-## What is a good RGD alternative for Amazon Relay?
-
-NudoIQ, if you want each booking to clear your own net profit. It [refreshes the board and books the loads that clear your number](https://nudoiq.com/amazon-relay-auto-refresh/).
-
-## How does NudoIQ compare to RGD for Amazon Relay?
-
-Side by side, with the source for every RGD fact.
-
-Updated October 2026
-
-From each Chrome Web Store listing and website, checked October 9, 2026. Dash: not on RGD's listing or website. We did not test their product. Spot an error? [Tell us on the contact page](https://nudoiq.com/support/).
-
-| Feature | NudoIQ | RGD |
-|---|---|---|
-| AutoBook at Min Net Profit | Yes | Not listed |
-| Net profit per load | Yes | Not listed |
-| Lane price history | Yes | Not listed |
-| Backhaul search | Yes | Not listed |
-| Post a Truck | Yes | Not listed |
-| Scorecard dispute letters | Yes | Not listed |
-| Telegram load alerts | Yes | Not listed |
-| Works in Spanish | Yes | Not listed |
-
-### Everything in NudoIQ
-
-Also included, in the same NudoIQ subscription.
-
-- Auto-refresh the load board
-- Contract offers
-- 7-day free trial, no card
-- Hide promoted loads and truck-posting pop-ups
-
-### Sources
-
-1. NudoIQ extension for Amazon Relay, and [nudoiq.com/get/](https://nudoiq.com/get/)
-2. RGD Chrome Web Store listing for Amazon Relay ([chromewebstore.google.com/detail/ehdmhmgjjjjjainokogkdokkadmboknm](https://chrome.google.com/webstore/detail/ehdmhmgjjjjjainokogkdokkadmboknm)), v1.2.0, updated October 5, 2026, checked October 9, 2026
-3. RGD website for Amazon Relay, [rolling-global.com](https://rolling-global.com/) (home page and Compare Plans), checked October 9, 2026
-4. RGD website for Amazon Relay, [rolling-global.com/faq](https://rolling-global.com/faq/), checked October 9, 2026
-
-RGD is a trademark of its owner, used here only to name and compare two Amazon Relay extensions. NudoIQ is not affiliated with Rolling Global Digital or with Amazon.
-
-To see how NudoIQ compares with RGD and five other Relay extensions on auto-booking, alerts and price, read [the full comparison](https://nudoiq.com/why-nudoiq/).
-
-## What is RGD?
-
-RGD is a Chrome extension for the Amazon Relay load board, from Rolling Global Digital, per its website checked October 9, 2026.
-
-## Does RGD auto book loads?
-
-Yes, on both its plans, by the filters you select (checked October 9, 2026). Its listing and site pages name no net profit setting. [NudoIQ's AutoBook](https://nudoiq.com/amazon-relay-auto-booker/) books only loads that clear your minimum net profit.
-
-## What does NudoIQ do for your loads that RGD doesn't list?
-
-Three things, none on RGD's listing or website as of October 9, 2026.
-
-- **Net profit floor:** AutoBook books only loads that clear your Min Net Profit.
-- **Net profit on every load:** net dollars and $/mile after the costs you enter.
-- **[Scorecard dispute letters](https://nudoiq.com/amazon-relay-scorecard/):** drafted for you. You review and send. Amazon decides.
-
-## Who NudoIQ fits best
-
-- You want loads booked for you, only the ones that clear your minimum net profit.
-- You want to see what each load nets before you take it.
-- You fight scorecard violations and want the dispute letter drafted for you.
-
-Not sure? Try NudoIQ 7 days free. If it doesn't fit how you book, switch back.
-
-[Try NudoIQ 7 days free](https://nudoiq.com/get/)
-
-## How do you switch from RGD to NudoIQ?
-
-Turn off or remove RGD, add NudoIQ from the Chrome Web Store, [open the Relay load board](https://nudoiq.com/amazon-relay-load-board/) and press START. Your Relay login doesn't change.
-
-## RGD alternative FAQ
-
-### What is the RGD auto booker for Amazon Relay?
-RGD is an auto booker and refresher for Amazon Relay, from Rolling Global Digital (checked October 9, 2026). NudoIQ is a separate one, with AutoBook at your minimum net profit.
-
-### What is Rolling Global Digital?
-The company behind RGD, going by its website, rolling-global.com (checked October 9, 2026). NudoIQ comes from a different company, Sami Enterprises LLC, not affiliated with Rolling Global Digital.
-
-### Is RGD AutoBooker a Chrome extension?
-Yes, it installs from the Chrome Web Store. NudoIQ is a separate Chrome extension. If you try both, run one load board extension at a time so they don't clash.
-
-### Does RGD auto book loads?
-Yes, on both its plans, by the filters you select (checked October 9, 2026). NudoIQ's AutoBook books only loads that clear your minimum net profit.
-
-### Does RGD have a free trial?
-Yes, 7 days with no card required, per its store listing (checked October 9, 2026). NudoIQ's trial includes AutoBook. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
-
-### Does RGD auto book Amazon Relay contracts?
-Yes, its Business plan lists a contracts AutoBooker (checked October 9, 2026). NudoIQ refreshes short-term contract offers too, and can alert you or AutoBook the ones that meet your minimums.
-
-### How does NudoIQ decide which loads to book?
-Only loads that clear your Min Net Profit and it can fully price, up to your Max books. Alert mode just alerts. See [what happens if you cancel a load](https://nudoiq.com/amazon-relay-cancel-load/).
-
-### Does NudoIQ work in Spanish?
-Yes. NudoIQ's buttons and banners on the load board work in English and Spanish. Telegram messages are in English. RGD's listing language is English (checked October 9, 2026).
-
-### Can I switch from RGD to NudoIQ?
-Yes, in a few minutes. Turn off or remove RGD, add NudoIQ from the Chrome Web Store and start your 7 days free. Your Relay login stays the same.
-
-### Is NudoIQ or RGD made by Amazon?
-No. NudoIQ is an independent product by Sami Enterprises LLC, not affiliated with, endorsed or sponsored by Amazon. RGD comes from Rolling Global Digital, per its website.
-
-
-
----
-
-# Easy Relay alternative: NudoIQ vs EasyRelay for the Amazon Relay load board
-
-URL: https://nudoiq.com/easyrelay-alternative/
-Published: 2026-10-10. Last updated: 2026-10-14.
-
-Short answer: For loads booked for you while you drive or dispatch, NudoIQ is the EasyRelay alternative. AutoBook books only the loads that clear your minimum net profit. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
-
-## What is a good Easy Relay alternative?
-
-NudoIQ, if you want loads booked for you while you drive or dispatch. It [refreshes the board and books the loads that clear your number](https://nudoiq.com/amazon-relay-auto-refresh/).
-
-## How does NudoIQ compare to Easy Relay?
-
-Side by side, with the source for every EasyRelay fact.
-
-Updated October 2026
-
-From each Chrome Web Store listing and website, checked October 9, 2026. Dash: not on EasyRelay's listing or website. We did not test their product. Spot an error? [Tell us on the contact page](https://nudoiq.com/support/).
-
-| Feature | NudoIQ | EasyRelay |
-|---|---|---|
-| AutoBook at Min Net Profit | Yes | Not listed |
-| Net profit per load | Yes | Not listed |
-| Lane price history | Yes | Not listed |
-| Scorecard dispute letters | Yes | Not listed |
-| Contract offers | Yes | Not listed |
-| Works in Spanish | Yes | Not listed |
-
-### Everything in NudoIQ
-
-Also included, in the same NudoIQ subscription.
-
-- Auto-refresh the load board
-- Quick booking
-- New-load and price-up alerts
-- Backhaul search
-- Post a Truck
-- Telegram alerts
-- Hide promoted loads and truck-posting pop-ups
-
-### Sources
-
-1. NudoIQ extension for Amazon Relay, and [nudoiq.com/get/](https://nudoiq.com/get/)
-2. EasyRelay Chrome Web Store listing for Amazon Relay ([chromewebstore.google.com/detail/obmcimindeajfoacnmfbiifcoomomhag](https://chrome.google.com/webstore/detail/obmcimindeajfoacnmfbiifcoomomhag)), v1.24.138, updated September 24, 2026, checked October 9, 2026
-3. Easy Relay website, [easyrelay.us](https://www.easyrelay.us/en) (home page, plans and FAQ), checked October 9, 2026
-4. Easy Relay website, [easyrelay.us](https://www.easyrelay.us/en/all-features) (full tool overview page), checked October 9, 2026
-
-EasyRelay is a trademark of its owner, used here only to name and compare two Amazon Relay extensions. NudoIQ is not affiliated with Easy Relay LLC or with Amazon.
-
-To see how NudoIQ compares with EasyRelay and five other Relay extensions on auto-booking, alerts and price, read [the full comparison](https://nudoiq.com/why-nudoiq/).
-
-## What is Easy Relay?
-
-EasyRelay is a Chrome extension for the Amazon Relay load board, published by Easy Relay LLC, per its store listing checked October 9, 2026.
-
-## Does Easy Relay auto book loads?
-
-Its store listing and plans don't say so (checked October 9, 2026), though its website's description mentions auto-booking. [NudoIQ's AutoBook books for you](https://nudoiq.com/amazon-relay-auto-booker/), only loads that clear your minimum net profit.
-
-## What does NudoIQ do that Easy Relay doesn't list?
-
-Three things, none on EasyRelay's listing or plans as of October 9, 2026.
-
-- **AutoBook:** books loads that clear your Min Net Profit, up to your Max books.
-- **Net profit on every load:** net dollars and $/mile after the costs you enter.
-- **[Scorecard dispute letters](https://nudoiq.com/amazon-relay-scorecard/):** drafted for you. You review and send. Amazon decides.
-
-## Who NudoIQ fits best
-
-- You want loads booked for you, only the ones that clear your minimum net profit.
-- You want to see what each load nets before you take it.
-- You fight scorecard violations and want the dispute letter drafted for you.
-
-Not sure? Try NudoIQ 7 days free. If it doesn't fit how you book, switch back.
-
-[Try NudoIQ 7 days free](https://nudoiq.com/get/)
-
-## How do you switch from Easy Relay to NudoIQ?
-
-Turn off or remove EasyRelay, add NudoIQ from the Chrome Web Store, [open the Relay load board](https://nudoiq.com/amazon-relay-load-board/) and press START. Your Relay login doesn't change.
-
-## Easy Relay alternative FAQ
-
-### What is Easy Relay?
-Easy Relay is a Chrome extension for Amazon Relay, published by Easy Relay LLC (checked October 9, 2026). NudoIQ is a separate one, with AutoBook at your minimum net profit.
-
-### Is Easy Relay a Chrome extension?
-Yes, it installs from the Chrome Web Store. NudoIQ is a separate Chrome extension. If you try both, run one load board extension at a time so they don't clash.
-
-### Is it EasyRelay or Easy Relay?
-Both, for the same extension. Its Chrome Web Store listing says EasyRelay, and its website and company, Easy Relay LLC, say Easy Relay.
-
-### Does Easy Relay auto book loads?
-Its store listing and plans don't say so (checked October 9, 2026), though its website's description mentions auto-booking. NudoIQ's AutoBook books only loads that clear your minimum net profit.
-
-### Does Easy Relay have a free trial?
-Its home page lists a 7-day free trial (checked October 9, 2026). NudoIQ's trial includes AutoBook. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
-
-### How does NudoIQ decide which loads to book?
-Only loads that clear your Min Net Profit and it can fully price, up to your Max books. Alert mode just alerts. See [what happens if you cancel a load](https://nudoiq.com/amazon-relay-cancel-load/).
-
-### Does NudoIQ work in Spanish?
-Yes. NudoIQ's buttons and banners on the load board work in English and Spanish. Telegram messages are in English. EasyRelay's listing language is English (checked October 9, 2026).
-
-### Can I switch from Easy Relay to NudoIQ?
-Yes, in a few minutes. Turn off or remove EasyRelay, add NudoIQ from the Chrome Web Store and start your 7 days free. Your Relay login stays the same.
-
-### Is NudoIQ or Easy Relay made by Amazon?
-No. NudoIQ is an independent product by Sami Enterprises LLC, not affiliated with, endorsed or sponsored by Amazon. EasyRelay is published by Easy Relay LLC.
-
-
-
----
-
-# Cardamon Relay alternative: NudoIQ vs Cardamon for the Amazon Relay load board
-
-URL: https://nudoiq.com/cardamon-alternative/
-Published: 2026-10-16. Last updated: 2026-10-16.
-
-Short answer: For loads booked only when they clear your minimum net profit after your own costs, NudoIQ is the Cardamon alternative. It also drafts scorecard dispute letters. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
-
-## What is a good Cardamon Relay alternative?
-
-NudoIQ, if you want loads booked by net profit, after your own costs. It [refreshes the board and books the loads that clear your number](https://nudoiq.com/amazon-relay-auto-refresh/).
-
-## How does NudoIQ compare to Cardamon?
-
-Side by side, with the source for every Cardamon fact.
-
-| Feature | NudoIQ | Cardamon |
-|---|---|---|
-| AutoBook at Min Net Profit | Yes | Not listed |
-| Net profit per load | Yes | Not listed |
-| Lane price history | Yes | Not listed |
-| Backhaul search | Yes | Not listed |
-| Post a Truck | Yes | Not listed |
-| Scorecard dispute letters | Yes | Not listed |
-| Telegram load alerts | Yes | Not listed |
-| Contract offers | Yes | Not listed |
-| Spanish buttons and banners | Yes | Not listed |
-
-From each Chrome Web Store listing and website, checked October 16, 2026. Dash: not on Cardamon's listing or website. We did not test their product. Spot an error? [Tell us on the contact page](https://nudoiq.com/support/).
-
-Everything in NudoIQ: Auto-refresh the load board, One-tap booking, 7-day free trial, no card, Hide promoted loads and truck-posting pop-ups, One price for every truck in your fleet, Never asks for your Amazon password, Cancel yourself anytime from your billing page.
-
-Sources:
-1. NudoIQ extension for Amazon Relay, and [nudoiq.com/get/](https://nudoiq.com/get/)
-2. Cardamon Chrome Web Store listing for Amazon Relay, v12.18, updated October 4, 2026, checked October 16, 2026 ([chromewebstore.google.com/detail/ikbhbonbdgohhiilbpbffcjgnpbpmfah](https://chrome.google.com/webstore/detail/ikbhbonbdgohhiilbpbffcjgnpbpmfah))
-3. cardamon.org Relay Autobooker product page, checked October 16, 2026 ([cardamon.org/products/relay-autobooker](https://www.cardamon.org/products/relay-autobooker/))
-4. Cardamon Chrome Web Store reviews (rating and written reviews), checked October 16, 2026 ([chromewebstore.google.com/detail/ikbhbonbdgohhiilbpbffcjgnpbpmfah](https://chrome.google.com/webstore/detail/ikbhbonbdgohhiilbpbffcjgnpbpmfah/reviews))
-5. NudoIQ Chrome Web Store listing (rating), checked October 16, 2026
-
-Cardamon is a trademark of its owner, used here only to name and compare two Amazon Relay extensions. NudoIQ is not affiliated with Cardamon or with Amazon.
-
-To see how NudoIQ compares with Cardamon and five other Relay extensions on auto-booking, alerts and price, read [the full comparison](https://nudoiq.com/why-nudoiq/).
-
-## How do NudoIQ and Cardamon rate on the Chrome Web Store?
-
-Each Chrome Web Store rating, plus Cardamon's newest written review, checked October 16, 2026.
-
-**NudoIQ**
-- 5.0: Rating on the Chrome Web Store, checked Oct 16, 2026
-
-**Cardamon**
-- 3.8: Rating on the Chrome Web Store, checked Oct 16, 2026
-- Sep 11, 2026: Newest written review, 1 star: "Not proper work"
-
-## What is Cardamon?
-
-Cardamon (Relay AutoBooker & Refresher Cardamon) is a Chrome extension for the Amazon Relay load board, from Cardamon Inc., per its store listing and website checked October 16, 2026.
-
-## Does Cardamon auto book loads?
-
-Yes, on its Pro plan, per its store listing (checked October 16, 2026). [NudoIQ's AutoBook](https://nudoiq.com/amazon-relay-auto-booker/) books only loads that clear your minimum net profit, after your own costs.
-
-## What does NudoIQ do that Cardamon doesn't list?
-
-Three things, none on Cardamon's listing or website as of October 16, 2026.
-
-- **Net profit floor:** AutoBook books only loads that clear your Min Net Profit.
-- **Net profit on every load:** net dollars and $/mile after the costs you enter.
-- **[Scorecard dispute letters](https://nudoiq.com/amazon-relay-scorecard/):** drafted for you. You review and send. Amazon decides.
-
-## Who NudoIQ fits best
-
-- You want loads booked for you, only the ones that clear your minimum net profit.
-- You want to see what each load nets before you take it.
-- You fight scorecard violations and want the dispute letter drafted for you.
-
-Not sure? Try NudoIQ 7 days free. If it doesn't fit how you book, switch back.
-
-[Try NudoIQ 7 days free](https://nudoiq.com/get/)
-
-## How do you switch from Cardamon to NudoIQ?
-
-Turn off or remove Cardamon, add NudoIQ from the Chrome Web Store, [open the Relay load board](https://nudoiq.com/amazon-relay-load-board/) and press START. Your Relay login doesn't change.
-
-## Cardamon Relay alternative FAQ
-
-### What is Cardamon Relay?
-
-Cardamon is a Chrome extension for Amazon Relay, from Cardamon Inc. (checked October 16, 2026). NudoIQ is a separate one, with AutoBook at your minimum net profit.
-
-### Is Cardamon working?
-
-Its newest written store review, from September 11, 2026, is 1 star: "Not proper work." Its listing was last updated October 4, 2026 (checked October 16, 2026). We did not test their product.
-
-### Does Cardamon auto book loads?
-
-Yes, on its Pro plan, per its store listing (checked October 16, 2026). NudoIQ's AutoBook books only loads that clear your minimum net profit, and skips any load it can't fully price.
-
-### Does Cardamon show net profit per load?
-
-Not on its listing or website (checked October 16, 2026). NudoIQ shows net dollars and $/mile on every load, after the costs you enter.
-
-### Is Cardamon a Chrome extension?
-
-Yes, it installs from the Chrome Web Store. NudoIQ is a separate Chrome extension. If you try both, run one load board extension at a time so they don't clash.
-
-### Can I switch from Cardamon to NudoIQ?
-
-Yes, in a few minutes. Turn off or remove Cardamon, add NudoIQ from the Chrome Web Store and start your 7 days free. Your Relay login stays the same.
-
-### Is NudoIQ or Cardamon made by Amazon?
-
-No. NudoIQ is an independent product by Sami Enterprises LLC, not affiliated with, endorsed or sponsored by Amazon. Cardamon comes from Cardamon Inc., per its website.
-
-### Does NudoIQ work in Spanish?
-
-Yes. NudoIQ's buttons and banners on the load board work in English and Spanish. Telegram messages are in English. Cardamon's listing language is English (checked October 16, 2026).
-
-### How does NudoIQ decide which loads to book?
-
-Only loads that clear your Min Net Profit and it can fully price, up to your Max books. Alert mode just alerts. See [what happens if you cancel a load](https://nudoiq.com/amazon-relay-cancel-load/).
-
-Let the board book itself, at your number. Try it free for 7 days. No card required. Only $49.99 after the trial is over. Cancel anytime.
-
 
 ---
 
@@ -7030,7 +6460,7 @@ Yes. Amazon says Amazon Freight now hauls for external shippers, so loads from c
 # Amazon Relay business for sale: what to know before you buy
 
 URL: https://nudoiq.com/amazon-relay-business-for-sale/
-Published: 2026-10-16. Last updated: 2026-10-16.
+Published: 2026-10-16. Last updated: 2026-12-13.
 
 Short answer: Amazon Relay businesses for sale are listed by sellers, not by Amazon. Amazon doesn't say a Relay account, grade or contracts carry over to a buyer, and it asks you to email relay-ownership-transfers@amazon.com at least 30 days ahead.
 
@@ -7068,7 +6498,7 @@ Amazon also tells carriers to report unauthorized changes to an account's setup,
 
 ## Does DOT authority transfer with a sale?
 
-That's an FMCSA question. FMCSA's rules on "Transfers of Operating Authority" are in [49 CFR Part 365, Subpart D](https://www.ecfr.gov/current/title-49/part-365/subpart-D). They cover approval "to merge, transfer, or lease their operating rights." Some sections there are temporary or suspended, so read the current text or ask FMCSA.
+That's an FMCSA question. FMCSA's rules on "Transfers of Operating Authority" are in [49 CFR Part 365, Subpart D](https://www.ecfr.gov/current/title-49/part-365). They cover approval "to merge, transfer, or lease their operating rights." Some sections there are temporary or suspended, so read the current text or ask FMCSA.
 
 Relay needs a DOT number with interstate authority, active for at least 180 days, and a valid MC number. Amazon doesn't say whether DOT tenure counts from the original grant date after a sale.
 

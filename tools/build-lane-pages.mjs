@@ -34,7 +34,9 @@ const J = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'lanes.json'), 'utf8'))
 const COPY = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'copy.json'), 'utf8'));
 const P = J.params, N = J.national, LANES = J.lanes;
 const CSV_NAME = `amazon-relay-lane-rates-${P.as_of}.csv`;
-const UPDATED = '2026-10-23';   // 2026-10-23: after-fuel column + 2026 titles (data window still ends P.as_of)
+const UPDATED = '2026-12-13';   // 2026-12-13: lane pages folded into the hub, city pairs added (data window still ends P.as_of)
+const LANE_UPDATED = '2026-10-23';   // last content change on the lane pages themselves
+let pageDate = LANE_UPDATED;   // switched to UPDATED before the hub is built
 
 // ── formatting ───────────────────────────────────────────────────
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -53,6 +55,10 @@ const TRIP = { all: 'All loads', OW: 'One way', RT: 'Round trip', MS: 'Multi-sto
 const laneName = (l) => `${l.o_name} to ${l.d_name}`;
 const laneShort = (l) => `${l.o} to ${l.d}`;
 const laneUrl = (l) => `/${HUB}/${l.slug}/`;
+// 2026-12-13 SEO audit: five lane pages were near-duplicates with 0-3 Search Console impressions in 90 days. They now
+// redirect to the hub, which carries their rows and city pairs. Only these slugs still get a page.
+const PAGE_SLUGS = new Set(['tn-to-tn']);
+const hasPage = (l) => PAGE_SLUGS.has(l.slug);
 const SRC_PHRASE = 'from loads seen by NudoIQ users on the Amazon Relay board';
 
 // ── template pieces copied from a current guide ──────────────────
@@ -118,7 +124,7 @@ const VARIABLES = [
 function datasetLd({ name, description, url, spatial, first, last, keywords }) {
   return { '@context': 'https://schema.org', '@type': 'Dataset', '@id': `${url}#dataset`, name, description, url,
     creator: { '@id': `${SITE}/#organization` }, publisher: { '@id': `${SITE}/#organization` },
-    datePublished: PUBLISHED, dateModified: UPDATED, temporalCoverage: `${first}/${last}`,
+    datePublished: PUBLISHED, dateModified: pageDate, temporalCoverage: `${first}/${last}`,
     spatialCoverage: { '@type': 'Place', name: spatial }, variableMeasured: VARIABLES, isAccessibleForFree: true,
     measurementTechnique: 'Distinct Amazon Relay loads seen on the load board by users of the NudoIQ browser extension, deduplicated by load ID; medians and interquartile ranges by trip type.',
     keywords: ['Amazon Relay', 'Amazon Relay rates', 'rate per mile', 'load board', ...keywords],
@@ -126,7 +132,7 @@ function datasetLd({ name, description, url, spatial, first, last, keywords }) {
 }
 function articleLd({ headline, description, url, abstract }) {
   return { '@context': 'https://schema.org', '@type': 'Article', headline, description, abstract, mainEntityOfPage: url, url,
-    image: `${SITE}/assets/og-image-1200x630.png`, datePublished: PUBLISHED, dateModified: UPDATED, inLanguage: 'en-US',
+    image: `${SITE}/assets/og-image-1200x630.png`, datePublished: PUBLISHED, dateModified: pageDate, inLanguage: 'en-US',
     author: { '@type': 'Organization', name: 'NudoIQ', url: `${SITE}/` }, about: { '@id': `${SITE}/#software` },
     isBasedOn: { '@id': `${url}#dataset` }, publisher: PUBLISHER };
 }
@@ -227,7 +233,7 @@ const methodNote = `<aside class="lr-method"><p><strong>How these numbers were c
 
 const RELATED_FIXED = [
   ['/get/', 'NudoIQ for the Amazon Relay load board', 'Lane Intelligence shows these numbers next to each load on your own board.'],
-  ['/amazon-relay-load-board/', 'How the Amazon Relay Load Board Works', null],
+  ['/amazon-relay-load-board/', 'Amazon Relay load board: how it works and how long loads last', null],
   ['/amazon-relay-scorecard/', 'Amazon Relay scorecard: how the performance score works and how to dispute it', null],
 ];
 function related(extra) {
@@ -264,7 +270,7 @@ ${CTA_TPL}
 ${related(extraRelated)}
 ${FOOT_TPL}`;
 }
-const byline = (first, last) => `<p class="byline">NudoIQ data &middot; Loads first seen <time datetime="${first}">${dLong(first)}</time> to <time datetime="${last}">${dLong(last)}</time> &middot; Published <time datetime="${PUBLISHED}">${dLong(PUBLISHED)}</time> &middot; Last updated <time datetime="${UPDATED}">${dLong(UPDATED)}</time></p>`;
+const byline = (first, last) => `<p class="byline">NudoIQ data &middot; Loads first seen <time datetime="${first}">${dLong(first)}</time> to <time datetime="${last}">${dLong(last)}</time> &middot; Published <time datetime="${PUBLISHED}">${dLong(PUBLISHED)}</time> &middot; Last updated <time datetime="${pageDate}">${dLong(pageDate)}</time></p>`;
 
 // ── facts used in sentences and placeholders ─────────────────────
 const best = (l) => (l.OW && l.OW.pay_med != null ? ['OW', l.OW] : ['all', l.all]);
@@ -352,7 +358,7 @@ for (const l of LANES) {
     methodNote,
   ].join('\n');
 
-  const others = LANES.filter((o) => o.slug !== l.slug).map((o) => [laneUrl(o), `Amazon Relay rates: ${laneName(o)} (${laneShort(o)})`]);
+  const others = LANES.filter((o) => o.slug !== l.slug && hasPage(o)).map((o) => [laneUrl(o), `Amazon Relay rates: ${laneName(o)} (${laneShort(o)})`]);
   const trail = [['Home', '/'], ['Guides', '/guides/'], ['Amazon Relay rates', `/${HUB}/`], [laneShort(l), laneUrl(l)]];
   const abstract = laneAnswer(l);
   const ld = [articleLd({ headline: h1, description, url, abstract }), crumbLd(trail), faqLd(faq), { '@context': 'https://schema.org', '@graph': [ORG] },
@@ -361,12 +367,14 @@ for (const l of LANES) {
       spatial: `${l.o_name} to ${l.d_name}, United States`, first: a.first_date, last: a.last_date, keywords: [`${l.o_name} to ${l.d_name}`, `${laneShort(l)} freight`] })];
   const html = page({ title, description, url, slug: `${HUB}/${l.slug}`, ld, trail, h1, intro, byline: byline(a.first_date, a.last_date), body, faq,
     extraRelated: [[`/${HUB}/`, 'Amazon Relay rates by lane (all lanes)'], ...others.slice(0, 3)] });
+  l._title = h1; l._desc = description;   // also used by llms-full.txt for lanes without a page
+  if (!hasPage(l)) continue;
   fs.mkdirSync(path.join(ROOT, HUB, l.slug), { recursive: true });
   fs.writeFileSync(path.join(ROOT, HUB, l.slug, 'index.html'), utm(html, `${HUB}/${l.slug}/index.html`));
-  l._title = h1; l._desc = description;
 }
 
 // ── hub ──────────────────────────────────────────────────────────
+pageDate = UPDATED;
 {
   const a = N.all, ow = N.by_trip.OW, rt = N.by_trip.RT, url = `${SITE}/${HUB}/`;
   const first = a.first_date, last = a.last_date;
@@ -402,7 +410,7 @@ for (const l of LANES) {
   chartRows.push({ label: `All lanes, round trip (${int(rt.n)})`, med: rt.rpm_med, p25: rt.rpm_p25, p75: rt.rpm_p75 });
 
   const lanesRows = LANES.map((l) => { const [k, b] = best(l); return [
-    `<a href="${laneUrl(l)}">${esc(laneShort(l))} rates</a>`, int(l.all.n), `${usd2(b.rpm_med)}${k === 'OW' ? '' : '*'}`, `${afterFuel(b.rpm_med)}${k === 'OW' ? '' : '*'}`, `${usd0(b.pay_med)}${k === 'OW' ? '' : '*'}`,
+    hasPage(l) ? `<a href="${laneUrl(l)}">${esc(laneShort(l))} rates</a>` : esc(laneShort(l)), int(l.all.n), `${usd2(b.rpm_med)}${k === 'OW' ? '' : '*'}`, `${afterFuel(b.rpm_med)}${k === 'OW' ? '' : '*'}`, `${usd0(b.pay_med)}${k === 'OW' ? '' : '*'}`,
     int(b.miles_med), l.RT.rpm_med != null ? usd2(l.RT.rpm_med) : '–', durShort(l.all.dep_mins_med), `${dShort(l.all.first_date)}–${dShort(l.all.last_date)}`]; });
   const snapRows = N.snapshots.map((s) => [esc(`${s.o} to ${s.d}`), int(s.n),
     s.ow && s.ow.rpm_med != null ? usd2(s.ow.rpm_med) : `<span class="lr-few" title="${int(s.ow ? s.ow.n : 0)} one-way loads">–</span>`, usd2(s.rpm_med),
@@ -426,7 +434,12 @@ for (const l of LANES) {
     rangeChart({ id: 'chart-lanes', title: 'One-way rate per mile by lane: median and middle 50% of loads', rows: chartRows, note: `${range(first, last)}` }),
     table({ caption: `Lanes with at least ${p.min_lane} loads seen on at least ${p.min_days} days: loads first seen ${range(first, last)}, ${SRC_PHRASE}. One-way figures unless marked *.`,
       cols: ['Lane', 'Loads', 'Median per mile', NET_COL(), 'Median final price', 'Median miles', 'Round trip per mile', 'Median time on board', 'Dates'], rows: lanesRows }),
-    snapRows.length ? `<h3 id="short-window">Lanes seen in a short window (no page yet)</h3>` : '',
+    `<h3 id="city-pairs">${esc(COPY.hub.cities_h3)}</h3>`,
+    table({ caption: `City pairs with at least ${p.min_city} loads on the lanes above: loads first seen ${range(first, last)}, ${SRC_PHRASE}.`,
+      cols: ['City pair', 'Loads', 'Median final price', 'Median per mile', 'Median miles'],
+      rows: LANES.flatMap((l) => l.cities.map((c) => [c.n, [esc(`${c.ocity}, ${l.o} to ${c.dcity}, ${l.d}`), int(c.n), usd0(c.pay_med), usd2(c.rpm_med), int(c.miles_med)]]))
+        .sort((x, y) => y[0] - x[0]).map((x) => x[1]) }),
+    snapRows.length ? `<h3 id="short-window">Lanes seen in a short window</h3>` : '',
     snapRows.length ? table({ caption: `Lanes with at least ${p.min_lane} loads but seen on fewer than ${p.min_days} days, so they read as a snapshot, not a typical rate: ${SRC_PHRASE}.`,
       cols: ['Lane', 'Loads', 'One way per mile', 'All loads per mile', 'Dates', 'Days with data', 'Main origin'], rows: snapRows }) : '',
     `<h2 id="time-on-board">How long Amazon Relay loads stay on the board</h2>`,
@@ -446,7 +459,7 @@ for (const l of LANES) {
 <li><strong>Price.</strong> &ldquo;Final price&rdquo; is the last price a NudoIQ user saw for the load before it left the board. Relay prices go up and down while a load is posted, so the first price seen is reported separately. These are board prices, not what any carrier was paid or earned, and they do not include your costs.</li>
 <li><strong>Rate per mile.</strong> Final price divided by the miles shown on the board. Round trips are split from one-way loads because their miles include the drive back. A load is a round trip when Relay marks it as one, when it ends where it started, or when its miles are at least 1.7 times the shortest trip seen between the same two cities. Loads that could not be classified count in &ldquo;All loads&rdquo; only.</li>
 <li><strong>Medians and middle 50%.</strong> Medians, with the 25th to 75th percentile range, so a few unusual loads do not move the numbers.</li>
-<li><strong>Lanes.</strong> A lane is an origin state and destination state. A lane gets a page when it has at least ${p.min_lane} distinct loads seen on at least ${p.min_days} different days. City pairs are shown with at least ${p.min_city} loads, and a trip-type figure with at least ${p.min_sub} loads.</li>
+<li><strong>Lanes.</strong> A lane is an origin state and destination state. A lane is listed in the table when it has at least ${p.min_lane} distinct loads seen on at least ${p.min_days} different days. City pairs are shown with at least ${p.min_city} loads, and a trip-type figure with at least ${p.min_sub} loads.</li>
 <li><strong>Time on the board.</strong> Minutes from the first time a NudoIQ user saw a load to the last time, counted only for loads that were missing when the same lane was checked again ${p.gone_window_min[0]} to ${p.gone_window_min[1]} minutes later. A load may have been posted before anyone saw it, and leaving the board does not always mean it was booked, so treat this as a guide. At least ${p.min_dwell} such loads are needed to show the figure.</li>
 <li><strong>Time of day.</strong> Tested on one-way loads only, after allowing for trip length (shorter runs price higher per mile). A difference is shown only when p &lt; ${p.sig_p} and the gap is at least 5%. &ldquo;When first seen&rdquo; is when a NudoIQ user first saw the load, not when Amazon posted it.</li>
 <li><strong>Limits.</strong> The data follows where NudoIQ users search, so most loads start in Tennessee, and the lanes here are not a national sample. Equipment type is not recorded. Numbers will change as more loads are seen.</li>
@@ -460,12 +473,12 @@ for (const l of LANES) {
   const h1 = 'Amazon Relay rates by lane';
   const ld = [articleLd({ headline: 'Amazon Relay rates by lane: rate per mile from NudoIQ board data', description, url, abstract: answer }), crumbLd(trail), faqLd(faq),
     { '@context': 'https://schema.org', '@graph': [ORG] },
-    { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Amazon Relay lane rate pages', itemListElement: LANES.map((l, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}${laneUrl(l)}`, name: l._title })) },
+    { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Amazon Relay lane rate pages', itemListElement: LANES.filter(hasPage).map((l, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}${laneUrl(l)}`, name: l._title })) },
     datasetLd({ name: 'Amazon Relay lane rates, NudoIQ board data', url,
       description: `Final board prices, rate per mile, miles, time on the board and price changes for ${int(a.n)} distinct Amazon Relay loads first seen ${range(first, last)}, ${SRC_PHRASE}, by trip type and by lane (origin state to destination state). Observed board prices, not carrier earnings. Not provided by Amazon.`,
       spatial: 'United States (mostly loads starting in Tennessee)', first, last, keywords: ['lane rates', 'freight rates', 'Tennessee', 'Kentucky', 'Georgia'] })];
   const html = page({ title, description, url, slug: HUB, ld, trail, h1, intro, byline: byline(first, last), body, faq,
-    extraRelated: LANES.slice(0, 3).map((l) => [laneUrl(l), l._title]) });
+    extraRelated: LANES.filter(hasPage).map((l) => [laneUrl(l), l._title]) });
   fs.mkdirSync(path.join(ROOT, HUB), { recursive: true });
   fs.writeFileSync(path.join(ROOT, HUB, 'index.html'), utm(html, `${HUB}/index.html`));
   N._title = h1; N._desc = description; N._answer = answer;
@@ -498,9 +511,9 @@ for (const l of LANES) {
   let xml = fs.readFileSync(file, 'utf8');
   const nl = xml.includes('\r\n') ? '\r\n' : '\n';
   xml = xml.replace(/\r\n/g, '\n');
-  const urls = [[`${SITE}/${HUB}/`, '0.7'], ...LANES.map((l) => [`${SITE}${laneUrl(l)}`, '0.6'])];
+  const urls = [[`${SITE}/${HUB}/`, '0.7'], ...LANES.filter(hasPage).map((l) => [`${SITE}${laneUrl(l)}`, '0.6'])];
   for (const [loc, pr] of urls) {
-    const entry = `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${UPDATED}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${pr}</priority>\n  </url>\n`;
+    const entry = `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${loc.endsWith(`/${HUB}/`) ? UPDATED : LANE_UPDATED}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${pr}</priority>\n  </url>\n`;
     const re = new RegExp(`  <url>\\n    <loc>${loc.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')}</loc>[\\s\\S]*?</url>\\n`);
     xml = re.test(xml) ? xml.replace(re, entry) : xml.replace('</urlset>', entry + '</urlset>');
   }
@@ -533,7 +546,7 @@ for (const l of LANES) {
   const a = N.all, ow = N.by_trip.OW, rt = N.by_trip.RT;
   const para = `NudoIQ also publishes Amazon Relay lane rates from loads its users saw on the Amazon Relay board: ${int(a.n)} distinct loads first seen ${range(a.first_date, a.last_date)}, mostly starting in Tennessee. One-way loads had a median final board price of ${usd2(ow.rpm_med)} per mile and round trips ${usd2(rt.rpm_med)} per mile; ${pct(a.share_raised)} of loads were raised in price while posted. These are observed board prices, not carrier earnings, and Amazon did not provide the data. Lanes, method and caveats: ${SITE}/${HUB}/`;
   t = t.replace(/(## Original data\n\n[^\n]+\n)/, (m0, g1) => `${g1}\n${para}\n`);
-  const pages = [`- [Amazon Relay rates by lane](${SITE}/${HUB}/): ${N._desc}`, ...LANES.map((l) => `- [${l._title}](${SITE}${laneUrl(l)}): ${l._desc}`)];
+  const pages = [`- [Amazon Relay rates by lane](${SITE}/${HUB}/): ${N._desc}`, ...LANES.filter(hasPage).map((l) => `- [${l._title}](${SITE}${laneUrl(l)}): ${l._desc}`)];
   t = t.replace(/(- \[Amazon Relay carrier data[^\n]*\n)/, (m0, g1) => `${g1}${pages.join('\n')}\n`);
   t = t.replace(/(## Data\n\n(?:- [^\n]*\n)+)/, (m0, g1) => `${g1}- [${CSV_NAME}](${SITE}/${HUB}/${CSV_NAME}): aggregate Amazon Relay lane rate numbers behind ${SITE}/${HUB}/ (no load IDs).\n`);
   if (!t.includes(`${SITE}/${HUB}/`)) throw new Error('llms.txt: anchors not found, nothing inserted');
@@ -557,7 +570,7 @@ for (const l of LANES) {
   const sec = [MARK, '', `URL: ${SITE}/${HUB}/`, `Published: ${PUBLISHED}. Last updated: ${UPDATED}.`, '', `Short answer: ${N._answer}`, '',
     `Rates by trip type (${int(a.n)} distinct loads first seen ${range(a.first_date, a.last_date)}, ${SRC_PHRASE}):`, '',
     mdT(RATE_COLS, ['OW', 'RT', 'MS', 'UNCLASSIFIED'].map((k) => rr(TRIP[k], N.by_trip[k])).concat([rr('All loads', a)])), '',
-    ...LANES.flatMap((l) => [`## ${l._title}`, '', `URL: ${SITE}${laneUrl(l)}`, '', laneAnswer(l), '',
+    ...LANES.flatMap((l) => [`## ${l._title}`, '', `URL: ${SITE}${hasPage(l) ? laneUrl(l) : `/${HUB}/#lanes`}`, '', laneAnswer(l), '',
       mdT(RATE_COLS, [rr('One way', l.OW), rr('Round trip', l.RT), rr('All loads', l.all)]), '']),
     'Method: each load counted once by load ID; final price = last price seen on the board; one-way and round trips split (round-trip miles include the drive back); medians with the middle 50%. Board prices, not carrier earnings. NudoIQ is not affiliated with Amazon, and Amazon did not provide or review this data.'];
   f = f.replace(/\n+$/, '\n') + `\n---\n\n${sec.join('\n')}` + (after ? after.replace(/\n*$/, '\n') : '\n');
@@ -574,4 +587,4 @@ for (const l of LANES) {
   fs.writeFileSync(path.join(DATA_DIR, 'MARTHA-PLACEHOLDERS.md'), out.join('\n'));
 }
 
-console.log(`Built /${HUB}/ + ${LANES.length} lane pages (${LANES.map((l) => l.slug).join(', ')}); ${PH.length} Martha placeholders open.`);
+console.log(`Built /${HUB}/ + ${LANES.filter(hasPage).length} lane page(s) (${LANES.filter(hasPage).map((l) => l.slug).join(', ')}); ${PH.length} Martha placeholders open.`);
