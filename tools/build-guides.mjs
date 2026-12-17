@@ -415,6 +415,7 @@ for (const p of pages) {
   const byline = `<p class="byline">${isData ? 'By Caleb, NudoIQ' : 'NudoIQ'} &middot; Published <time datetime="${p.published}">${fmtDate(p.published)}</time> &middot; Last updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time></p>`;
 
   const html = head({ title: p.title, description: p.description, url, extraLd: ld, slug: p.slug, headStyle: p.head_style || '' }) + `
+  <main id="main">
   <div class="doc-hero"><div class="doc-hero-in">
     <nav class="crumbs" aria-label="Breadcrumb">${crumbs(trail.map(([nm, u], i) => [nm, i === trail.length - 1 ? null : u]))}</nav>
     <h1 class="page-title">${inline(p.h1)}</h1>
@@ -443,6 +444,9 @@ ${p.faq.map((f) => `      <details><summary>${inline(f.q)}</summary><div class="
 ${related.slice(0, relatedCount).map((o) => `        <a href="/${o.slug}/">${inline(o.h1)}</a>`).join('\n')}
       </div>
     </nav>
+  </div>
+  </main>
+  <div class="container">
 ${FOOT}`;
   fs.mkdirSync(path.join(ROOT, p.slug), { recursive: true });
   // A page whose live HTML carries data-layout="custom" was hand-built (for example the scorecard page rebuilt
