@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://nudoiq.com/guides/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://nudoiq.com/amazon-relay-insurance-requirements/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -889,6 +889,24 @@
   <url>
     <loc>https://nudoiq.com/ru/kak-polzovatsya-amazon-relay/</loc>
     <lastmod>2026-10-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nudoiq.com/amazon-relay-insurance-cost/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nudoiq.com/amazon-relay-glossary/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nudoiq.com/pricing/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

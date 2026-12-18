@@ -424,7 +424,7 @@ Relay typically requires your DOT number to be at least 180 days old to complete
 # Amazon Relay Insurance Requirements
 
 URL: https://nudoiq.com/amazon-relay-insurance-requirements/
-Published: 2026-09-20. Last updated: 2026-10-16.
+Published: 2026-09-20. Last updated: 2026-12-18.
 
 Short answer: Amazon Relay requires $1,000,000 auto liability per occurrence, $100,000 cargo, and general liability of $1,000,000 per occurrence and $2,000,000 aggregate. Semi operators need $50,000 trailer interchange. A lapse blocks booking until coverage is reinstated.
 
@@ -509,16 +509,9 @@ Once you have certificates showing all four coverages at Amazon's minimums, uplo
 
 ## Insurance Cost Considerations
 
-Insurance premiums depend on several factors:
-- Your carrier's safety record and claims history.
-- Years in business and driver experience.
-- Equipment type (box truck vs. tractor-trailer).
-- Geographic territory and annual mileage.
-- Your state's workers' compensation classification.
+Amazon's [insurance post](https://relay.amazon.com/blog/intro-to-amazon-relay/understanding-amazon-relay-insurance-requirements) gives typical figures, not a quote: newer carriers "typically pay between $12,000 and $18,000 annually," and experienced carriers with clean records "often pay $8,000 to $14,000." Fleets vary with size and safety history.
 
-**There is no standard "Amazon Relay insurance" price.** Two carriers with the same trucks can pay vastly different premiums based on their track record. A new carrier with no history will pay more than an established carrier with a clean record.
-
-**Do not call Amazon for premium quotes or rate recommendations.** Contact a commercial truck insurance broker who works with owner-operators. Many specialize in this market and can find competitive rates.
+For what drives the price and how to lower it, see [what Relay insurance costs](https://nudoiq.com/amazon-relay-insurance-cost/). Ask a commercial truck insurance broker for your own quote.
 
 ## What Happens After You're Approved
 
@@ -7954,3 +7947,263 @@ Amazon doesn't say a grade changes a load's price. Higher grades get first pick 
 
 ### Is Amazon Relay worth it with these rates?
 It depends on your own costs and lanes. Our guide on [whether Amazon Relay is worth it](https://nudoiq.com/is-amazon-relay-worth-it/) walks through how to decide.
+
+---
+
+# How much does Amazon Relay insurance cost?
+
+URL: https://nudoiq.com/amazon-relay-insurance-cost/
+Published: 2026-12-18. Last updated: 2026-12-18.
+
+Short answer: Amazon says newer carriers typically pay $12,000 to $18,000 a year for the required Relay coverage. Experienced carriers with clean records often pay $8,000 to $14,000. Those are Amazon's typical figures, not a quote. Your price depends on your history, equipment, radius and claims.
+
+## How much does Amazon Relay insurance cost?
+
+Amazon gives two typical ranges in its [insurance requirements post](https://relay.amazon.com/blog/intro-to-amazon-relay/understanding-amazon-relay-insurance-requirements):
+
+- **Newer carriers:** "typically pay between $12,000 and $18,000 annually for the required coverage."
+- **Experienced carriers with clean records:** "often pay $8,000 to $14,000."
+
+For fleets, Amazon says cost varies "based on size and safety history."
+
+These are Amazon's typical figures. They aren't a quote for you. Only a broker can price your own policy.
+
+Simple arithmetic on the newer-carrier range: $12,000 to $18,000 a year works out to $1,000 to $1,500 a month.
+
+## Does Amazon Relay set what you pay?
+
+No. Amazon says "Carriers ultimately decide who they get their coverage from." It sets the minimum coverage. You pick the insurer.
+
+The minimums are $100,000 cargo, $1,000,000 auto liability per occurrence and $1,000,000 / $2,000,000 general liability. Semis also need $50,000 trailer interchange. The full list is in our [insurance requirements guide](https://nudoiq.com/amazon-relay-insurance-requirements/).
+
+## What makes Relay insurance cost more or less?
+
+Amazon names six factors:
+
+- **Driving history and experience.**
+- **Equipment type and age.**
+- **Operating radius.** Amazon says "Regional operations typically cost less to insure than long-haul routes."
+- **Claims history.** Amazon says "Even one claim can increase your premiums for years."
+- **Credit score.**
+- **Safety protocols and technology.**
+
+Amazon also says your MC must be active for at least 180 days before you haul with Relay. See [new authority and Relay](https://nudoiq.com/amazon-relay-new-authority/).
+
+## How do you lower your Amazon Relay insurance cost?
+
+Amazon's post lists these steps:
+
+1. **Get a quote through McGriff.** Amazon says onboarded Relay carriers get "competitive quotes through McGriff Insurance" as part of Relay's deals and discounts. You can still buy anywhere.
+2. **Train your drivers.** Relay's [Learning Center](https://nudoiq.com/amazon-relay-learning-center/) has free safety courses.
+3. **Keep maintenance records.**
+4. **Add dash cams, GPS or telematics.** Amazon says these may lower rates.
+5. **Build a clean safety record.** See the [Relay safety score guide](https://nudoiq.com/amazon-relay-safety-score/).
+
+Relay also pays cash bonuses for collision-free miles with approved dash cams. Details are in our [Relay Rewards guide](https://nudoiq.com/amazon-relay-rewards/).
+
+## How does that compare with the federal minimum?
+
+FMCSA's minimum for general freight carriers in interstate commerce, for vehicles of 10,001 pounds or more, is $750,000 ([49 CFR 387.9](https://www.ecfr.gov/current/title-49/section-387.9)). Amazon's $1,000,000 auto liability is above that federal floor.
+
+## What does the industry average look like?
+
+The American Transportation Research Institute (ATRI) tracks trucking costs. Its 2026 update puts truck insurance premiums at 10.6 cents per mile in 2025, up from 10.2 cents in 2024 (+3.9%), as [FreightWaves reported](https://www.freightwaves.com/news/trucking-costs-outpaced-consumer-inflation-in-25-atri) on July 15, 2026.
+
+ATRI surveys combination truck-tractors (semis). It's a semi benchmark, not a box-truck figure.
+
+## What happens if your coverage lapses?
+
+Amazon says to renew 2 to 3 weeks before your policy expires. A lapse means you can't book or haul Relay loads until coverage is reinstated.
+
+If you employ W-2 drivers, workers' comp and employer's liability also apply. See our [workers' comp guide](https://nudoiq.com/amazon-relay-workers-comp/).
+
+## Where does NudoIQ fit?
+
+NudoIQ doesn't sell or price insurance. Ask a broker, or Amazon's McGriff offer, for that.
+
+NudoIQ is a Chrome extension for the Relay load board. Net profit per load uses the costs you enter once in settings, so you see what a load leaves after your costs.
+
+NudoIQ is independent and not affiliated with Amazon. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
+
+## Frequently asked questions
+
+### How much does Amazon Relay insurance cost per year?
+Amazon says newer carriers typically pay $12,000 to $18,000 a year, and experienced carriers with clean records often pay $8,000 to $14,000. Your own price depends on your history, equipment, radius and claims.
+
+### How much is Amazon Relay insurance for owner-operators?
+Amazon doesn't list a separate owner-operator price. Its typical ranges are for newer and experienced carriers. A broker who works with owner-operators can quote your exact policy.
+
+### Can I choose my own insurance company for Relay?
+Yes. Amazon says carriers decide who they get their coverage from. It also offers onboarded carriers quotes through McGriff Insurance.
+
+### Does one claim raise my Relay insurance cost?
+Amazon says even one claim can increase your premiums for years. Claims history is one of the factors it lists.
+
+### Is Amazon Relay insurance more than the federal minimum?
+Yes on auto liability. Amazon requires $1,000,000 per occurrence. The FMCSA minimum for general freight is $750,000.
+
+---
+
+# Amazon Relay glossary: what the terms mean
+
+URL: https://nudoiq.com/amazon-relay-glossary/
+Published: 2026-12-18. Last updated: 2026-12-18.
+
+Short answer: This is an A to Z glossary of Amazon Relay terms. Each entry gives a short plain-English definition drawn from Amazon's own public pages, with a link to the guide that covers it. Terms include blocks, TONU, ROC, power only, spot loads, domicile, UIIA and the four scorecard metrics.
+
+## A to C
+
+- **Acceptance.** One of the four scorecard metrics. It tracks how often you reject (cancel) loads you booked, including expired loads. Amazon says the closer to pickup you reject, the higher the penalty. See [what happens if you cancel a load](https://nudoiq.com/amazon-relay-cancel-load/).
+- **App usage.** A scorecard metric. It checks whether drivers follow Amazon's rules for the Relay mobile app on Amazon loads, such as keeping the app open and location services on during a trip. See the [scorecard guide](https://nudoiq.com/amazon-relay-scorecard/).
+- **Auction.** Carriers bid on 3 to 6 month contracts for one-way lanes. The leading bid at close wins, and the winning rate is locked for the whole contract. Bidding takes a C+ grade or better. See [Relay auctions](https://nudoiq.com/amazon-relay-auctions/).
+- **Block.** Carriers reserve blocks of work, and hostling and shuttle runs are booked by blocks of time. Amazon says blocks are typically paid in full even if your drivers and equipment aren't needed. See [TONU and blocks](https://nudoiq.com/amazon-relay-tonu/).
+- **BOL (bill of lading).** The shipping document for a load. Amazon says Relay uses electronic bills of lading. See the [Relay app guide](https://nudoiq.com/amazon-relay-app/).
+- **Box truck.** Relay accepts 16 ft and 26 ft dock-height box trucks with a working tuck-under liftgate. Cargo vans aren't accepted. See [box truck requirements](https://nudoiq.com/amazon-relay-box-truck/) and [cargo vans](https://nudoiq.com/amazon-relay-cargo-van/).
+- **CARB Clean Truck Check.** Diesel and alternative fuel trucks over 14,000 pounds need this certification to haul Relay loads through California, even if registered in another state. See the [California CARB guide](https://nudoiq.com/amazon-relay-california-carb/).
+- **Certificate of insurance (COI).** An ACORD form from your broker showing each required coverage and limit. See [insurance requirements](https://nudoiq.com/amazon-relay-insurance-requirements/).
+- **Contract.** Pre-planned work you book weeks ahead, at a fixed rate, for up to 6 months. Amazon offers full-week, partial-week, reservation and standby contracts. You need a B grade or better to book new ones. See the [contracts guide](https://nudoiq.com/amazon-relay-contracts/).
+
+## D to H
+
+- **Disruption-free.** A scorecard metric that counts interruptions in transit, such as stationary trailers and loads with no assigned driver. See the [scorecard guide](https://nudoiq.com/amazon-relay-scorecard/).
+- **Dispute.** Amazon publishes two routes. Submit payment disputes in the Relay portal within 30 days of reviewing your weekly invoice, and let Relay know to dispute on-time score impacts. See the [disputes guide](https://nudoiq.com/amazon-relay-disputes/).
+- **Domicile.** A greater city area. Amazon says a round trip "begins and ends in the same domicile." Contracts start and end at a domicile, and some auctions run between two. See [domiciles](https://nudoiq.com/amazon-relay-domicile/).
+- **DOT number, MC number and the 180 days.** Relay requires a DOT number with interstate authority active for at least 180 days and a valid MC number. See the [requirements guide](https://nudoiq.com/amazon-relay-requirements/) and [new authority](https://nudoiq.com/amazon-relay-new-authority/).
+- **Fuel surcharge.** On spot loads it's inside the all-in price on the load board, with the base rate and tolls. In auctions you bid the base rate, and fuel and tolls are paid after the load. See the [fuel surcharge guide](https://nudoiq.com/amazon-relay-fuel-surcharge/).
+- **Hostling.** Moving trailers within one Amazon location. You book it by blocks of time, and Amazon says you're paid for the full block. See [hostler and shuttle loads](https://nudoiq.com/amazon-relay-hostler-shuttle-loads/).
+
+## I to P
+
+- **Intermodal.** Power-only drayage runs between Amazon sites and rail ramps, typically under 3 hours of driving one way. You need a Class 8 truck, UIIA certification and Amazon's online intermodal safety courses. See the [intermodal guide](https://nudoiq.com/amazon-relay-intermodal/).
+- **Learning Center.** A free library of self-paced courses inside your Relay account. See [the Learning Center and Relay 101](https://nudoiq.com/amazon-relay-learning-center/).
+- **Load board.** The Relay load board is at relay.amazon.com. It lists Amazon freight 24 hours a day, 7 days a week, and it's free to search and book. See the [load board guide](https://nudoiq.com/amazon-relay-load-board/).
+- **NSC number.** Required to haul on Amazon Relay Canada, along with a DOT number with interstate authority and a valid MC number for cross-border work. See [Relay Canada](https://nudoiq.com/amazon-relay-canada/).
+- **On-time.** A scorecard metric. It's the share of loads that arrive by the planned time at origin and destination, measured from the check-in timestamp. See the [scorecard guide](https://nudoiq.com/amazon-relay-scorecard/).
+- **Performance score, scorecard and letter grade.** Each carrier gets a performance score from 0% to 100%, shown as a letter grade from F to A+. It covers the last six weeks and four metrics: on-time, acceptance, app usage and disruption-free. Your overall score equals your lowest metric. See the [scorecard guide](https://nudoiq.com/amazon-relay-scorecard/).
+- **Post A Truck.** You post your availability (up to two weeks ahead), a pickup radius and maximum deadhead, and your minimum rate per mile. Relay matches loads to the order and books them for you. See [Post A Truck](https://nudoiq.com/amazon-relay-post-a-truck/).
+- **Power only.** The carrier brings the tractor and Amazon provides the trailer. Amazon says the majority of Relay loads are power only. See the [power only guide](https://nudoiq.com/amazon-relay-power-only/).
+
+## R to S
+
+- **Reefer.** Refrigerated loads, including grocery shipments, available to all carriers based on performance score. Trucks must be food grade and units pre-cooled at least 1.5 hours before pickup. See the [reefer guide](https://nudoiq.com/amazon-relay-reefer/).
+- **Relay app.** Amazon's mobile app for iOS and Android. Drivers for onboarded Relay carriers use it for their schedule, facility check-in and check-out, routes, load instructions and issue reports. See the [Relay app guide](https://nudoiq.com/amazon-relay-app/).
+- **Relay Assistant.** Relay's AI-powered chat. Top-performing carriers can use it to negotiate rates and pickup times on urgent spot loads, and Amazon either approves the request or may send a counteroffer. See [Relay Assistant](https://nudoiq.com/amazon-relay-assistant/).
+- **Relay Rewards.** Amazon's rewards program for approved Relay carriers. It's US only. Everyone starts in the Basic tier, and tiers update on the 5th of each month. See [Relay Rewards](https://nudoiq.com/amazon-relay-rewards/).
+- **ROC (Relay Operations Center).** Amazon's 24/7 support for loads in progress, reached through the Relay portal or the Relay app. Amazon says there's no official Relay phone number. See [how to contact Relay](https://nudoiq.com/amazon-relay-contact/).
+- **Safety scorecard.** A scorecard in your Relay account, separate from your performance score. It shows your FMCSA BASIC percentiles, your safety rating and a Yes/No on whether you meet Relay's requirements. See the [safety score guide](https://nudoiq.com/amazon-relay-safety-score/).
+- **Shuttle.** Runs that move trailers between nearby Amazon sites, usually within 50 miles. You book them by blocks of time. See [hostler and shuttle loads](https://nudoiq.com/amazon-relay-hostler-shuttle-loads/).
+- **Spot load.** A load you book on the board at the listed price. Spot loads can be one-way or round trip. Carriers graded A+, A and B+ get early access to new ones. See the [loads guide](https://nudoiq.com/amazon-relay-loads/).
+- **Support Center.** Where account and security problems go, when you're logged in to your Relay account. See [how to contact Relay](https://nudoiq.com/amazon-relay-contact/).
+
+## T to W
+
+- **TONU (truck ordered not used).** Amazon publishes no TONU policy or amount for Relay. See the [TONU guide](https://nudoiq.com/amazon-relay-tonu/).
+- **Trailer interchange.** Covers damage to trailers you pull that don't belong to you. Amazon requires at least $50,000 for semi operators. See [insurance requirements](https://nudoiq.com/amazon-relay-insurance-requirements/).
+- **Trailer rental marketplace.** Relay's equipment marketplace, where approved carriers bid in live auctions to rent their 53' dry van trailers to Amazon, at a rate per trailer per week. See [trailer rental](https://nudoiq.com/amazon-relay-trailer-rental/).
+- **UIIA.** The Uniform Intermodal Interchange Agreement. Intermodal loads require a certification from it. See the [intermodal guide](https://nudoiq.com/amazon-relay-intermodal/).
+- **Weekly payment cycle.** The cycle runs Sunday to Saturday. Everything completed before 23:59 Saturday is paid the following Friday. See the [payments guide](https://nudoiq.com/amazon-relay-payments/).
+- **Workers' comp.** Amazon's FAQ asks for workers' compensation "in all jurisdictions where your company operates" and employer's liability of at least $100,000 per occurrence. See the [workers' comp guide](https://nudoiq.com/amazon-relay-workers-comp/).
+
+## What's not in this glossary?
+
+VRID. Amazon publishes no definition of it, so we left it out instead of guessing.
+
+## Where does NudoIQ fit?
+
+NudoIQ is a Chrome extension for the Relay load board. It auto-refreshes at a speed you set, sends new-load alerts, shows net profit per load, and drafts scorecard dispute letters. It's independent and not affiliated with Amazon.
+
+Try it free for 7 days. No card required. Only $49.99 after the trial is over.
+
+## Frequently asked questions
+
+### What does ROC stand for on Amazon Relay?
+ROC stands for Relay Operations Center. Amazon says it provides 24/7 operational support for carriers, reached through the Relay portal or Relay mobile.
+
+### What is a block on Amazon Relay?
+Carriers reserve blocks, and hostling and shuttle runs are booked by blocks of time. Amazon says blocks are typically paid in full even if your drivers and equipment aren't needed.
+
+### What's the difference between a spot load and a contract?
+A spot load is booked on the load board at the listed price. A contract is pre-planned work you book weeks ahead, at a fixed rate, for up to 6 months. New contracts need a B grade or better.
+
+### What does domicile mean on Relay?
+A domicile is a greater city area. Amazon says a round trip begins and ends in the same domicile, so drivers get back home.
+
+---
+
+# NudoIQ pricing: one plan, $49.99 a month
+
+URL: https://nudoiq.com/pricing/
+Published: 2026-12-18. Last updated: 2026-12-18.
+
+Short answer: NudoIQ has one plan. Your free week lasts 7 days, with every feature on and no card needed. After that it's $49.99 a month, and only if you add a card. You get one free week per Relay company. Cancel anytime in the billing portal or by email.
+
+## How much does NudoIQ cost?
+
+Try it free for 7 days. No card required. Only $49.99 after the trial is over.
+
+That's $49.99 a month. There's one plan. There's no yearly plan and no tier to pick.
+
+## How does the free week work?
+
+- **7 days.** Start your free week and every feature is on.
+- **No card to start.** You add a card only if you want to keep going.
+- **One free week per Relay company.** A company that already had its week pays to continue.
+
+After the week, NudoIQ charges $49.99 a month, and only if you add a card.
+
+## What's included in the plan?
+
+Everything below comes in the one plan:
+
+- **Auto-refresh** of the Relay load board at a speed you set. See [Relay auto-refresh](https://nudoiq.com/amazon-relay-auto-refresh/).
+- **New-load alerts**, including Telegram push.
+- **Net profit per load**, from the costs you enter: miles per gallon, diesel price, driver pay and maintenance.
+- **Scorecard reader**, plus a performance dispute letter and an evidence checklist. See the [scorecard guide](https://nudoiq.com/amazon-relay-scorecard/) and [Relay disputes](https://nudoiq.com/amazon-relay-disputes/).
+- **Payments view.**
+- **Hours-of-service dashboard.**
+- **In-transit view.** It shows ETA against schedule within 15 minutes either way, and flags an app signal older than 60 minutes.
+- **Relay Assistant shortcut.**
+- **Fleet dashboard** with trip history and revenue by truck and driver.
+- **Spanish interface.**
+
+## Where does it work?
+
+NudoIQ runs in Chrome and other Chromium browsers, such as Edge and Brave. On Android it works through Chromium extension browsers like Kiwi or Lemur. See the [Android guide](https://nudoiq.com/android/). It doesn't work on iPhone.
+
+For the basics, read our [Relay Chrome extension guide](https://nudoiq.com/amazon-relay-chrome-extension/).
+
+## Does NudoIQ ask for my Amazon password?
+
+No. It runs in your own logged-in browser, so it never asks for your Amazon password.
+
+NudoIQ is independent and not affiliated with Amazon.
+
+## How do you cancel NudoIQ?
+
+Two ways:
+
+1. Use the Stripe billing portal at [nudoiq.com/billing/](https://nudoiq.com/billing/).
+2. Email contact@nudoiq.com. Cancellations by email are handled within one business day.
+
+Cancelling stops future charges. Your access continues until the end of the period you paid for.
+
+After the trial, charges are final, with no partial-period refunds. Read the full [refund policy](https://nudoiq.com/refund-policy.html).
+
+## Frequently asked questions
+
+### Do I need a card for the NudoIQ trial?
+No. The 7-day trial needs no card. You add a card only if you want to keep using NudoIQ after the week.
+
+### What happens after the 7 days?
+Your free week ends. To keep going, you add a card and NudoIQ charges $49.99 a month. A company that already used its free week pays to continue.
+
+### How do I cancel?
+Use the Stripe billing portal at nudoiq.com/billing/ or email contact@nudoiq.com. Cancelling stops future charges, and access continues until the end of the paid period.
+
+### Is there a yearly plan?
+No. There's one monthly plan, $49.99.
+
+### Does NudoIQ work on iPhone?
+No. It works in Chrome and other Chromium browsers, and on Android through Chromium extension browsers like Kiwi or Lemur.
+
+Questions? Email contact@nudoiq.com. NudoIQ, 2709 N Hayden Island Dr STE 436020, Portland, OR 97217.

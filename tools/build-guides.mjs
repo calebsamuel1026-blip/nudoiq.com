@@ -41,7 +41,7 @@ const ORG = { '@type': 'Organization', '@id': 'https://nudoiq.com/#organization'
 // Display order on the hub and in "related" lists.
 const ORDER = [
   'amazon-relay-load-board', 'what-is-amazon-relay', 'amazon-relay-requirements',
-  'amazon-relay-insurance-requirements', 'amazon-relay-box-truck', 'how-much-does-amazon-relay-pay',
+  'amazon-relay-insurance-requirements', 'amazon-relay-insurance-cost', 'amazon-relay-box-truck', 'how-much-does-amazon-relay-pay',
   'is-amazon-relay-worth-it', 'amazon-relay-scorecard', 'amazon-relay-auto-refresh',
   'amazon-relay-auto-booker', 'best-amazon-relay-extensions', 'loadfetcher-alternative',
   'amazon-relay-loads', 'amazon-relay-carrier-data', 'amazon-relay-box-truck-loads', 'amazon-relay-power-only',
