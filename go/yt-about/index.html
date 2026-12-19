@@ -26,10 +26,13 @@
   var lc = String(c).toLowerCase(), ch = CH[lc] || (/^partner-[a-z0-9-]{2,30}$/.test(lc) ? ["partner", "referral"] : null);
   if (ch) {
     var STORE = "https://chromewebstore.google.com/detail/nudoiq/bjilnjgfdndecmamphkkcpplfmniocgk";
-    var TO = { m: "/m/", home: "/", calc: "/tools/relay-load-calculator/", letter: "/tools/relay-dispute-letter/", es: "/es/", ru: "/ru/", store: STORE };
+    var TO = { m: "/m/", dispatch: "/dispatch/", home: "/", calc: "/tools/relay-load-calculator/", letter: "/tools/relay-dispute-letter/", es: "/es/", ru: "/ru/", store: STORE };
     var phone = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || view === "mobile";
-    var to = TO[q.get("to")] || TO.m;
-    if (to === STORE && phone) to = TO.m;           // an extension can't install on a phone; /m/ emails the link
+    // 2026-12-18 (T757): partner-<slug> links (dispatcher offices, D210/T699) default to the dispatcher page /dispatch/
+    // (it handles phone + computer and passes utm_* onto its store links); every other channel keeps /m/. ?to= still wins.
+    var isPartner = /^partner-/.test(lc);
+    var to = TO[q.get("to")] || (isPartner ? TO.dispatch : TO.m);
+    if (to === STORE && phone) to = isPartner ? TO.dispatch : TO.m;           // an extension can't install on a phone; /m/ emails the link
     var sv = (q.get("v") || "").replace(/[^\w.\-]/g, "").slice(0, 40);
     var utm = "utm_source=" + ch[0] + "&utm_medium=" + ch[1] + "&utm_campaign=" + encodeURIComponent(lc) + (sv ? "&utm_content=" + encodeURIComponent(sv) : "");
     try {
