@@ -24,6 +24,10 @@
     "fb-page": ["facebook", "profile"], "ig": ["instagram", "profile"], "ig-post": ["instagram", "social"], "tiktok": ["tiktok", "profile"], "li": ["linkedin", "profile"],
     "tg": ["telegram", "community"], "dir": ["directory", "listing"] };
   var lc = String(c).toLowerCase(), ch = CH[lc] || (/^partner-[a-z0-9-]{2,30}$/.test(lc) ? ["partner", "referral"] : null);
+  // 2026-12-21 (T840): per-video YouTube links. yt-<slug> = how-to video description (YT-HOWTO batch), yu-<slug> = search-titled Short
+  // (YU-SHORTS batch). Same youtube source; utm_campaign carries the full slug so each video is its own campaign.
+  if (!ch && /^yt-[a-z0-9-]{2,36}$/.test(lc)) ch = ["youtube", "video"];
+  if (!ch && /^yu-[a-z0-9-]{2,36}$/.test(lc)) ch = ["youtube", "search"];
   if (ch) {
     var STORE = "https://chromewebstore.google.com/detail/nudoiq/bjilnjgfdndecmamphkkcpplfmniocgk";
     var TO = { m: "/m/", dispatch: "/dispatch/", home: "/", calc: "/tools/relay-load-calculator/", letter: "/tools/relay-dispute-letter/", es: "/es/", ru: "/ru/", store: STORE };
