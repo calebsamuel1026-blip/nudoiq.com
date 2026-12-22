@@ -402,8 +402,29 @@
     document.body.classList.add('nq-has-bar');
   }
 
+  // 2026-12-21 (Clarity run, D224): the top promo bar drew dead clicks on /, /support/ and /ru/ pages (Clarity 30 d).
+  // Make it a real link to the page's own first store CTA (same href + UTM), so a tap does what the visitor expects.
+  // Banner words unchanged. The existing store-click tracking (and, on a phone, the email sheet) handles the click.
+  // Pages with no store CTA (e.g. /welcome/) are left alone.
+  function linkPromo() {
+    var bar = document.querySelector('.promo');
+    if (!bar || bar.querySelector('a')) return;
+    var links = document.querySelectorAll('a[href]'), cta = null;
+    for (var i = 0; i < links.length; i++) { if (isStoreLink(links[i])) { cta = links[i]; break; } }
+    if (!cta) return;
+    var a = document.createElement('a');
+    a.href = cta.href; a.target = '_blank'; a.rel = 'noopener';
+    a.setAttribute('data-cta', 'promo-bar');
+    a.style.cssText = 'color:inherit;text-decoration:none;display:block';
+    while (bar.firstChild) a.appendChild(bar.firstChild);
+    bar.appendChild(a);
+  }
+
   function init() {
     saveFirstTouch();
+    try { linkPromo(); } catch (e) {}
+    // Clarity custom tag so recordings and heatmaps can be filtered by site language (Clarity run 2026-12-21).
+    try { if (window.clarity) window.clarity('set', 'site_lang', lang()); } catch (e) {}
     if (!isMobile()) { initDesktopStoreClick(); return; }
     injectStyles();
     if (BAR) injectBar();
