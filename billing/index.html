@@ -18,6 +18,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="/assets/doc.css">
+  <style>
+    /* 2026-12-22 T947: restart block for ended trials. Button and small print: Martha, X1_trial_over_screen (TRIAL-CONVERSION-COPY-2026-10-03.json).
+       No X1 headline: subscribers also reach this page (extension settings), so "Your free week is over" would be false for them. Radius 8px = portal button. */
+    .restart{margin-top:24px;padding-top:24px;border-top:1px solid rgba(22,22,22,.11)}
+    .restart input[type=email]{width:100%;height:54px;font:inherit;font-size:16px;padding:13px 16px;border:1px solid #868C98;border-radius:8px;background:#fff;color:var(--ink);outline:none}
+    .restart input[type=email]:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(51,102,255,.15)}
+    .restart .btn{width:100%;margin-top:16px;min-height:54px;border-radius:8px;font-size:16px;font-weight:600;letter-spacing:0;white-space:normal}
+    .section .restart .fine{font-size:13px;line-height:1.5;margin:12px 0 0;text-wrap:pretty}
+  </style>
 </head>
 <body>
   <header class="top"><div class="wrap topin">
@@ -29,12 +38,26 @@
       <p>View your invoices, update your card, or cancel your subscription.</p>
       <p><a class="nq-portal" hidden style="display:inline-block;padding:14px 22px;border-radius:8px;background:#3366FF;color:#fff;font-weight:600;text-decoration:none" rel="noopener">Open billing portal</a></p>
       <p>Can't log in? Email <a href="mailto:contact@nudoiq.com">contact@nudoiq.com</a> and we'll help you cancel.</p>
+      <form class="restart" action="https://rxyuzshudfqgtmqenipi.supabase.co/functions/v1/create-checkout" method="get">
+        <input type="hidden" name="intent" value="subscribe">
+        <input type="hidden" name="lang" value="en">
+        <input type="email" name="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="name@example.com" aria-label="Email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" required>
+        <button class="btn btn-go" type="submit" data-cta="billing-restart">Turn NudoIQ back on</button>
+        <p class="fine">$49.99/month. Cancel anytime. Card needed now. Secure checkout by Stripe.</p>
+      </form>
     </div>
     <div class="section" data-lang="es" lang="es">
       <h2>Administra tu suscripción</h2>
       <p>Ve tus recibos, actualiza tu tarjeta o cancela tu suscripción.</p>
       <p><a class="nq-portal" hidden style="display:inline-block;padding:14px 22px;border-radius:8px;background:#3366FF;color:#fff;font-weight:600;text-decoration:none" rel="noopener">Abrir portal de facturación</a></p>
       <p>¿No puedes acceder? Envía un correo a <a href="mailto:contact@nudoiq.com">contact@nudoiq.com</a> y te ayudaremos a cancelar.</p>
+      <form class="restart" action="https://rxyuzshudfqgtmqenipi.supabase.co/functions/v1/create-checkout" method="get">
+        <input type="hidden" name="intent" value="subscribe">
+        <input type="hidden" name="lang" value="es">
+        <input type="email" name="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="name@example.com" aria-label="Email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" required>
+        <button class="btn btn-go" type="submit" data-cta="billing-restart">Volver a activar NudoIQ</button>
+        <p class="fine">$49.99 al mes. Cancela cuando quieras. Se necesita tarjeta ahora. Pago seguro con Stripe.</p>
+      </form>
     </div>
   </main>
   <script>
