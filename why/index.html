@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NudoIQ</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/icons/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="/assets/page.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap topin">
+    <a class="brand" href="/" aria-label="NudoIQ home"><svg class="wordmark" viewBox="0 0 158 40" role="img" aria-label="NudoIQ"><text x="0" y="29" style="font-family:&#39;Geist&#39;,Arial,sans-serif;font-weight:800;font-size:31px;letter-spacing:-.06em"><tspan fill="#3366FF">N</tspan><tspan fill="#161616">udoIQ</tspan></text></svg></a>
+  </div>
+</header>
+
+<main class="wrap" style="padding-top:64px;padding-bottom:96px">
+  <p class="lede">Thank you. If you want to say more, just reply to my email.</p>
+</main>
+
+<script>
+/* One-tap reason ask (T887). The link carries a reason code and a random per-person token, nothing else.
+   Logs one funnel_events row per person per reason, only after the page has been visible for DWELL ms,
+   so a mail scanner that only fetches the URL writes nothing. */
+(function () {
+  var DWELL = 2500;
+  var REASONS = ['no_load', 'price', 'trust', 'other'];
+  var q = new URLSearchParams(location.search);
+  var r = q.get('r'), t = String(q.get('t') || '').toLowerCase();
+  if (REASONS.indexOf(r) < 0 || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(t)) return;
+  if (/^(localhost|127\.0\.0\.1)?$/.test(location.hostname)) return;
+  if (navigator.webdriver) return;
+  var key = 'nq_why_' + t + '_' + r, timer = null, done = false;
+  try { if (localStorage.getItem(key)) return; } catch (e) {}
+  var AK = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ4eXV6c2h1ZGZxZ3RtcWVuaXBpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgyNTY1MzQsImV4cCI6MjA5MzgzMjUzNH0.Gc8UJdtwNFN1n8yNUE3Brs44KWkAe6deUHq0ysKhYdM';
+  function send() {
+    done = true;
+    fetch('https://rxyuzshudfqgtmqenipi.supabase.co/rest/v1/funnel_events', {
+      method: 'POST',
+      keepalive: true,
+      headers: { apikey: AK, Authorization: 'Bearer ' + AK, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+      body: JSON.stringify({ install_id: t, step: 'reason_tap_' + r, metadata: { v: 1, dwell_ms: DWELL } })
+    }).then(function (res) {
+      /* 409 = this person already logged this reason */
+      if (res.ok || res.status === 409) { try { localStorage.setItem(key, '1'); } catch (e) {} }
+    }).catch(function () {});
+  }
+  function watch() {
+    if (done) return;
+    clearTimeout(timer);
+    if (document.visibilityState === 'visible') timer = setTimeout(send, DWELL);
+  }
+  document.addEventListener('visibilitychange', watch);
+  watch();
+})();
+</script>
+</body>
+</html>
