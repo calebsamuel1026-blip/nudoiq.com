@@ -1451,9 +1451,9 @@ SwiftRelay, from Premier IT Solutions, refreshes the board, and auto-books on it
 
 Cardamon, from Cardamon Inc., lists auto-refresh, load filters, payout-change alerts and Pro auto-booking. Not listed: a net profit floor after your costs, net profit per load or scorecard dispute letters (checked October 16, 2026).
 
-### RGD
+### Riley Refresher
 
-RGD, from Rolling Global Digital, refreshes the board and auto-books by your filters on paid plans. Lists Multi Booking, Board Intelligence Mode and a 7-day no-card trial. Not listed: a net profit floor, net profit per load or scorecard dispute letters (checked December 13, 2026).
+Riley Refresher, from Rolling Global Digital, refreshes the board and auto-books by your filters on paid plans. Lists Multi Booking, Board Intelligence Mode and a 7-day no-card trial. Not listed: a net profit floor, net profit per load or scorecard dispute letters (checked December 13, 2026).
 
 ### EasyRelay
 
@@ -1533,7 +1533,7 @@ A good extension for you is one that:
 
 ## Why NudoIQ Stands Out
 
-NudoIQ does two things no other Relay extension lists: AutoBook that books only to your own minimum net profit after your own costs, and scorecard dispute letters (checked October 5, 2026, across 52 other Relay listings on the Chrome Web Store). No other listing shows net profit per load after your own driver pay, fuel, maintenance and deadhead.
+NudoIQ does two things no other Relay extension lists: AutoBook that books only to your own minimum net profit after your own costs, and scorecard dispute letters (checked October 5, 2026, across 52 other Relay listings on the Chrome Web Store).
 
 The extension is rated 5.0 on the Chrome Web Store and used by 300+ carriers. It costs $49.99 a month for every feature. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
 

@@ -35,19 +35,6 @@
     .hero p.ml{font-size:15px;color:var(--g3);margin-top:22px;max-width:62ch}
     .hero p.small{font-size:15px;color:var(--g3);margin-top:22px;max-width:62ch}
     @media (max-width:640px){.hero .btn{width:100%}}
-    .hf{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--ink-4)}
-    .hf[hidden],.hf [hidden]{display:none!important}
-    .hf .q{margin:0 0 8px;color:var(--ink-4);font-weight:500}
-    .hf .q .n{font-weight:400;color:var(--ink-4)}
-    .hf .ch{display:flex;flex-wrap:wrap;gap:6px}
-    .hf button{min-height:40px;padding:0 13px;border:1px solid rgba(30,48,110,.28);border-radius:var(--rp);background:#fff;
-      color:var(--ink);font:500 14.5px/1.2 var(--ff,'Inter Tight',sans-serif);cursor:pointer}
-    .hf button:hover{background:var(--paper-2);border-color:var(--navy)}
-    .hf button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-    @media (pointer:coarse),(max-width:980px){.hf button{min-height:44px}}
-    .hf .ty{margin:0;color:var(--ink);font-weight:500;display:flex;align-items:center;outline:none}
-    .hf .ty:empty{display:block}
-    .hf{max-width:560px}
   </style>
 </head>
 <body>
@@ -62,22 +49,6 @@
       <!-- 2026-10-18: one job, open the load board (research/funnel/welcome-trial-2026-10-18/). Region by time zone below. -->
       <a class="btn btn-go" href="https://relay.amazon.com/loadboard/search" target="_blank" rel="noopener" data-relay data-cta="free-week-on-open-relay">Open your load board</a>
       <p class="ml" data-t-ml>If we write to you, it comes from contact@nudoiq.com or hello@notify.nudoiq.com. Not in your inbox? Check Promotions or Spam. If it is in Spam, tap Not spam.</p>
-      <!-- 2026-12-28 (T1187): the /welcome/ install-source question, same words (research/copy/WELCOME-HEARD-FROM-2026-10-16.json).
-           Hidden until the one button is used or he leaves this tab and comes back. -->
-      <div class="hf" id="nq-hf" role="group" aria-label="Where did you find NudoIQ? Optional" data-t-aria="hf_aria" hidden>
-        <p class="q"><span data-t="hf_q">Where did you find NudoIQ?</span> <span class="n" data-t="hf_note">Optional, one click.</span></p>
-        <div class="ch">
-          <button type="button" data-hf="cws" data-t="opt_cws">Chrome Web Store</button>
-          <button type="button" data-hf="youtube" data-t="opt_youtube">YouTube</button>
-          <button type="button" data-hf="google" data-t="opt_google">Google</button>
-          <button type="button" data-hf="social" data-t="opt_social">Facebook or Instagram</button>
-          <button type="button" data-hf="email" data-t="opt_email">An email from us</button>
-          <button type="button" data-hf="word_of_mouth" data-t="opt_friend">Someone told me</button>
-          <button type="button" data-hf="other" data-t="opt_other">Other</button>
-        </div>
-        <span data-t="hf_thanks" hidden>Thanks, that helps a lot.</span>
-        <p class="ty" role="status" tabindex="-1"></p>
-      </div>
     </div></section>
   </main>
   <!-- 2026-10-18: Spanish and Russian by browser language or ?lang=es|ru. research/copy/ADS-LANDING-RU-AND-CANCEL-2026-10-18.json (Martha) -->
@@ -93,64 +64,9 @@
       document.querySelector("main h1").textContent = S.h1;
       document.querySelector("a[data-relay]").textContent = S.cta;
       if (S.ml) document.querySelector("[data-t-ml]").textContent = S.ml;
-      var H = {"es": {"hf_q": "¿Cómo te enteraste de NudoIQ?", "hf_note": "Opcional, un clic.", "opt_cws": "Chrome Web Store", "opt_youtube": "YouTube", "opt_google": "Google", "opt_social": "Facebook o Instagram", "opt_email": "Un correo nuestro", "opt_friend": "Me lo recomendaron", "opt_other": "Otro", "hf_thanks": "Gracias, nos ayuda mucho.", "hf_aria": "¿Cómo te enteraste de NudoIQ? Opcional"}, "ru": {"hf_q": "Как вы узнали о NudoIQ?", "hf_note": "Необязательно, один клик.", "opt_cws": "Chrome Web Store", "opt_youtube": "YouTube", "opt_google": "Google", "opt_social": "Facebook или Instagram", "opt_email": "Письмо от нас", "opt_friend": "Мне посоветовали", "opt_other": "Другое", "hf_thanks": "Спасибо, это нам очень помогает.", "hf_aria": "Как вы узнали о NudoIQ? Необязательно"}};
-      [].forEach.call(document.querySelectorAll("#nq-hf [data-t]"), function (el) { var t = H[k][el.getAttribute("data-t")]; if (t) el.textContent = t; });
-      document.getElementById("nq-hf").setAttribute("aria-label", H[k].hf_aria);
     } catch (e) {}
   })();
   </script>
-
-  <script>
-        // Order is shuffled per visit (Other stays last) so a first-chip habit can't pile answers on one source; the order
-        // and the tapped position are stored with the answer. The answer is kept in localStorage until the row is written
-        // (2xx, or 409 = already stored), and re-sent on the next open if the first try failed. Keyed by install id, so a
-        // reinstall (new id) is asked again.
-        (function () {
-          try {
-            var q = new URLSearchParams(location.search), iid = localStorage.getItem('nudoiq_install_id') || '', K = 'nudoiq_funnel_heard_from', KP = 'nudoiq_heard_from_pending';
-            if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(iid) || localStorage.getItem(K) === iid) return;
-            var AK = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ4eXV6c2h1ZGZxZ3RtcWVuaXBpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgyNTY1MzQsImV4cCI6MjA5MzgzMjUzNH0.Gc8UJdtwNFN1n8yNUE3Brs44KWkAe6deUHq0ysKhYdM';
-            // Same anon INSERT-only path as first_touch above; the unique (install_id, step) index keeps one answer per install.
-            var send = function (row) {
-              fetch('https://rxyuzshudfqgtmqenipi.supabase.co/rest/v1/funnel_events', { method: 'POST', keepalive: true,
-                headers: { 'Content-Type': 'application/json', 'apikey': AK, 'Authorization': 'Bearer ' + AK, 'Prefer': 'return=minimal' },
-                body: JSON.stringify(row)
-              }).then(function (r) { if (r.ok || r.status === 409) { localStorage.setItem(K, iid); localStorage.removeItem(KP); } }).catch(function () {});
-            };
-            var pend = JSON.parse(localStorage.getItem(KP) || 'null');
-            if (pend && pend.install_id === iid) { send(pend); return; }
-            var box = document.getElementById('nq-hf'), ty = box.querySelector('.ty'), ch = box.querySelector('.ch');
-            var bs = [].slice.call(ch.querySelectorAll('button[data-hf]:not([data-hf=other])'));
-            for (var n = bs.length - 1; n > 0; n--) { var j = Math.floor(Math.random() * (n + 1)), t = bs[n]; bs[n] = bs[j]; bs[j] = t; }
-            bs.forEach(function (b) { ch.insertBefore(b, ch.querySelector('[data-hf=other]')); });
-            var show = function () { box.hidden = false; };
-            var onUse = function (e) {
-              if (e.type === 'auxclick' && e.button !== 1) return;
-              if (e.target.closest && e.target.closest('a[data-relay]')) show();
-            };
-            document.addEventListener('click', onUse, true);
-            document.addEventListener('auxclick', onUse, true);
-            var away = false;
-            document.addEventListener('visibilitychange', function () {
-              if (document.visibilityState === 'hidden') away = true; else if (away) show();
-            });
-            ch.addEventListener('click', function (e) {
-              var b = e.target.closest && e.target.closest('button[data-hf]');
-              if (!b || box.getAttribute('data-done')) return;
-              box.setAttribute('data-done', '1');
-              var all = [].slice.call(ch.querySelectorAll('button[data-hf]'));
-              var row = { install_id: iid, step: 'heard_from', metadata: { choice: b.getAttribute('data-hf'), surface: 'free_week_on',
-                lang: document.documentElement.lang === 'es' ? 'es' : 'en', pos: all.indexOf(b) + 1,
-                order: all.map(function (x) { return x.getAttribute('data-hf'); }).join(',') } };
-              try { localStorage.setItem(KP, JSON.stringify(row)); } catch (x) {}
-              ty.style.minHeight = ch.offsetHeight + 'px'; ch.hidden = true;   // same height: nothing moves
-              ty.textContent = box.querySelector('[data-t=hf_thanks]').textContent;
-              try { ty.focus({ preventScroll: true }); } catch (x) {}
-              send(row);
-            });
-          } catch (e) {}
-        })();
-      </script>
 
   <footer><div class="wrap">
     <div>© 2026 NudoIQ · Independent software for carriers</div>

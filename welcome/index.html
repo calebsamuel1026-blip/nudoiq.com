@@ -373,8 +373,6 @@
         (function () {
           try {
             var q = new URLSearchParams(location.search), iid = q.get('i') || '', K = 'nudoiq_funnel_heard_from', KP = 'nudoiq_heard_from_pending';
-            // 2026-12-28 (T1187): /free-week-on/ (same origin, no ?i=) reads the install id from here to ask the same question.
-            if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(iid)) localStorage.setItem('nudoiq_install_id', iid);
             if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(iid) || localStorage.getItem(K) === iid) return;
             var AK = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ4eXV6c2h1ZGZxZ3RtcWVuaXBpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgyNTY1MzQsImV4cCI6MjA5MzgzMjUzNH0.Gc8UJdtwNFN1n8yNUE3Brs44KWkAe6deUHq0ysKhYdM';
             // Same anon INSERT-only path as first_touch above; the unique (install_id, step) index keeps one answer per install.
@@ -411,7 +409,7 @@
               box.setAttribute('data-done', '1');
               var all = [].slice.call(ch.querySelectorAll('button[data-hf]'));
               var row = { install_id: iid, step: 'heard_from', metadata: { choice: b.getAttribute('data-hf'), surface: 'welcome',
-                lang: document.documentElement.lang === 'es' ? 'es' : 'en', src: (q.get('src') || 'direct').slice(0, 20),
+                lang: /^(es|ru)$/.test(document.documentElement.lang) ? document.documentElement.lang : 'en', src: (q.get('src') || 'direct').slice(0, 20),
                 v: (q.get('v') || '').slice(0, 12), pos: all.indexOf(b) + 1,
                 order: all.map(function (x) { return x.getAttribute('data-hf'); }).join(','), placed: box.closest('.hero') ? 'after_click' : 'below_steps' } };
               try { localStorage.setItem(KP, JSON.stringify(row)); } catch (x) {}
