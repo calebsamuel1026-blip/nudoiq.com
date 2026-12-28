@@ -373,6 +373,8 @@
         (function () {
           try {
             var q = new URLSearchParams(location.search), iid = q.get('i') || '', K = 'nudoiq_funnel_heard_from', KP = 'nudoiq_heard_from_pending';
+            // 2026-12-28 (T1187): /free-week-on/ (same origin, no ?i=) reads the install id from here to ask the same question.
+            if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(iid)) localStorage.setItem('nudoiq_install_id', iid);
             if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(iid) || localStorage.getItem(K) === iid) return;
             var AK = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ4eXV6c2h1ZGZxZ3RtcWVuaXBpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgyNTY1MzQsImV4cCI6MjA5MzgzMjUzNH0.Gc8UJdtwNFN1n8yNUE3Brs44KWkAe6deUHq0ysKhYdM';
             // Same anon INSERT-only path as first_touch above; the unique (install_id, step) index keeps one answer per install.
@@ -389,6 +391,20 @@
             for (var n = bs.length - 1; n > 0; n--) { var j = Math.floor(Math.random() * (n + 1)), t = bs[n]; bs[n] = bs[j]; bs[j] = t; }
             bs.forEach(function (b) { ch.insertBefore(b, ch.querySelector('[data-hf=other]')); });
             box.hidden = false;
+            // 2026-12-28 (T1187): below the steps it was never on screen (live: y 1493 on a 900 tall window), 0 answers. After
+            // the first Relay click the one job is done, so the same block moves under the button for when he comes back.
+            // At load the first screen still has one action. research/engineering/T1187-HEARD-FROM-2026-12-28.md
+            var lift = function (e) {
+              if (e.type === 'auxclick' && e.button !== 1) return;
+              var a = e.target.closest && e.target.closest('a[href*="relay.amazon."]');
+              var col = document.querySelector('.hero .grid > div');
+              if (!a || !col || box.parentNode === col || document.documentElement.getAttribute('data-welcome') === 'trial') return;
+              var sec = box.closest('.hfs');
+              col.appendChild(box);
+              if (sec) sec.hidden = true;
+            };
+            document.addEventListener('click', lift, true);
+            document.addEventListener('auxclick', lift, true);
             ch.addEventListener('click', function (e) {
               var b = e.target.closest && e.target.closest('button[data-hf]');
               if (!b || box.getAttribute('data-done')) return;
@@ -397,7 +413,7 @@
               var row = { install_id: iid, step: 'heard_from', metadata: { choice: b.getAttribute('data-hf'), surface: 'welcome',
                 lang: document.documentElement.lang === 'es' ? 'es' : 'en', src: (q.get('src') || 'direct').slice(0, 20),
                 v: (q.get('v') || '').slice(0, 12), pos: all.indexOf(b) + 1,
-                order: all.map(function (x) { return x.getAttribute('data-hf'); }).join(',') } };
+                order: all.map(function (x) { return x.getAttribute('data-hf'); }).join(','), placed: box.closest('.hero') ? 'after_click' : 'below_steps' } };
               try { localStorage.setItem(KP, JSON.stringify(row)); } catch (x) {}
               ty.style.minHeight = ch.offsetHeight + 'px'; ch.hidden = true;   // same height: nothing moves
               ty.textContent = box.querySelector('[data-t=hf_thanks]').textContent;
