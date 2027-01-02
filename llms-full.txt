@@ -1435,9 +1435,9 @@ Besides the bigger names, there are a dozen or so smaller refreshers in the cate
 
 ### LoadFetcher
 
-[LoadFetcher](https://nudoiq.com/loadfetcher-alternative/) lists auto refresh, load pricing and history, backhaul search, Post Truck Manager and Telegram alerts. Not listed: automatic booking, net profit per load or scorecard dispute letters (checked October 4, 2026).
+[LoadFetcher](https://nudoiq.com/loadfetcher-alternative/) lists auto refresh, load pricing and history, backhaul search, Post a Truck and Telegram alerts. Not listed: automatic booking or scorecard dispute letters (checked December 31, 2026).
 
-Auto booking, net profit and free trials in one table: [NudoIQ vs LoadFetcher](https://nudoiq.com/loadfetcher-alternative/).
+Auto booking and free trials in one table: [NudoIQ vs LoadFetcher](https://nudoiq.com/loadfetcher-alternative/).
 
 ### Rocket Relay and Rocket Pro
 
@@ -1491,15 +1491,14 @@ You can see what NudoIQ adds to your Relay board, and how to set it up, on our [
 | **Auto booking** | Yes | Not advertised | Yes (Pro) | Yes (Pro and up) | Yes |
 | **Profit floor, max cap** | Yes | Not advertised | Not advertised (Trip cap only, Pro) | Not advertised | Not advertised |
 | **Lane rate history** | Yes | Yes | Not advertised | Not advertised | Not advertised |
-| **Net profit per load** | Yes | Not advertised | Not advertised | Not advertised | Not advertised |
 | **Scorecard dispute drafting** | Yes | Not advertised | Not advertised | Not advertised | Not advertised |
 | **Backhaul finder** | Yes | Yes (Plus plan) | Not advertised | Not advertised | Not advertised |
 | **Post A Truck helper** | Yes | Yes | Yes (Pro) | Not advertised | Not advertised |
 | **Telegram alerts** | Yes | Yes (Plus plan) | Not advertised | Not advertised | Yes |
 
-Rows show features NudoIQ offers. "Not advertised" means not on that tool's Chrome Web Store listing or website, checked October 4 to 9, 2026.
+Rows show features NudoIQ offers. "Not advertised" means not on that tool's Chrome Web Store listing or website, checked October 5 to December 31, 2026.
 
-Checked on: LoadFetcher October 4, 2026. Rocket Relay and SwiftRelay listings and prices October 9, 2026, ratings October 5, 2026. FlashRelay October 5, 2026.
+Checked on: LoadFetcher December 31, 2026. Rocket Relay and SwiftRelay listings and prices October 9, 2026, ratings October 5, 2026. FlashRelay October 5, 2026.
 
 ## How to Choose
 
@@ -1679,9 +1678,9 @@ Yes, you can run NudoIQ in English or Spanish.
 # Load Fetcher alternative: NudoIQ vs LoadFetcher for the Amazon Relay load board
 
 URL: https://nudoiq.com/loadfetcher-alternative/
-Published: 2026-09-20. Last updated: 2026-10-14.
+Published: 2026-09-20. Last updated: 2026-12-31.
 
-Short answer: For loads booked for you while you drive or dispatch, NudoIQ is the Load Fetcher alternative. AutoBook books only the loads that clear your minimum net profit. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
+Short answer: For loads booked for you while you drive or dispatch, NudoIQ is the Load Fetcher alternative. AutoBook books only the loads that clear your minimum net profit. You get 7 days free with no card. If you add no card, the trial just ends and nothing is charged. If you add one, it is $49.99 a month after the 7 days. Cancel anytime in Stripe billing.
 
 ## What is a good Load Fetcher alternative?
 
@@ -1691,23 +1690,23 @@ NudoIQ, if you want loads booked for you while you drive or dispatch. It refresh
 
 What NudoIQ does that LoadFetcher doesn't list, with a source for every LoadFetcher fact.
 
-From each product's public Chrome Web Store listing and website, checked October 14, 2026. Dash: not on LoadFetcher's listing, plans or FAQ. We did not test their product. Spot an error? [Tell us on the contact page](https://nudoiq.com/support/).
+From each product's public Chrome Web Store listing and website, checked December 31, 2026. Dash: not on LoadFetcher's listing, plans or FAQ. We did not test their product. Spot an error? [Tell us on the contact page](https://nudoiq.com/support/).
 
 | Feature | NudoIQ | LoadFetcher |
 |---|---|---|
 | AutoBook at Min Net Profit | Yes | Not listed |
-| One-tap Instant Book | Yes | Not listed |
-| Net profit per load | Yes | Not listed |
 | Scorecard dispute letters | Yes | Not listed |
 | 7-day free trial, no card | Yes | Not listed |
-| Works in Spanish | Yes | Not listed |
+| Buttons and banners in Spanish | Yes | Not listed |
 
-"Not listed" means not on LoadFetcher's Chrome Web Store listing, plans or FAQ, checked October 14, 2026.
+"Not listed" means not on LoadFetcher's Chrome Web Store listing, plans or FAQ, checked December 31, 2026.
 
 ### Everything in NudoIQ
 
 Also included, in the same NudoIQ subscription.
 
+- Net profit on every load, after the costs you enter
+- One-tap Instant Book on new and price-up loads
 - Auto-refresh the load board
 - New-load and price-up alerts
 - Lane price history
@@ -1718,25 +1717,24 @@ Also included, in the same NudoIQ subscription.
 Sources:
 
 1. NudoIQ extension and nudoiq.com/get/
-2. LoadFetcher Chrome Web Store listing (chromewebstore.google.com/detail/ihcgicdogclbieclnldfjmlglkolankb), v3.25.2, updated October 10, 2026, checked October 14, 2026
-3. loadfetcher.com plans and FAQ, checked October 14, 2026
+2. LoadFetcher Chrome Web Store listing (chromewebstore.google.com/detail/ihcgicdogclbieclnldfjmlglkolankb), v3.28.41, updated December 24, 2026, checked December 31, 2026
+3. loadfetcher.com plans and FAQ, checked December 31, 2026
 
 LoadFetcher is a trademark of its owner, used here only to name and compare. NudoIQ is not affiliated with LoadFetcher or with Amazon.
 
 ## What is Load Fetcher?
 
-LoadFetcher is a Chrome extension for the Amazon Relay load board, published by Fierce Trade LLC, per its store listing checked October 14, 2026.
+LoadFetcher is a Chrome extension for the Amazon Relay load board, published by Fierce Trade LLC, per its store listing checked December 31, 2026.
 
 ## Does Load Fetcher auto book loads?
 
-Its public listing doesn't say so. As of October 14, 2026, automatic booking isn't on LoadFetcher's store listing or plans, though its website's title mentions auto booking. NudoIQ's AutoBook books for you, only loads that clear your Min Net Profit.
+As of December 31, 2026, automatic booking isn't on LoadFetcher's store listing or plans. The listing describes a Quick Book button that you click yourself. NudoIQ's AutoBook books for you, only loads that clear your Min Net Profit.
 
 ## What does NudoIQ do that Load Fetcher doesn't list?
 
-Three things, none on LoadFetcher's listing or plans as of October 14, 2026.
+Two things, neither on LoadFetcher's listing or plans as of December 31, 2026.
 
 - AutoBook: books loads that clear your Min Net Profit, up to your Max books.
-- Net profit on every load: net dollars and $/mile after the costs you enter.
 - Scorecard dispute letters: drafted for you. You review and send. Amazon decides.
 
 ## Who NudoIQ fits best
@@ -1756,7 +1754,7 @@ Turn off or remove LoadFetcher, add NudoIQ from the Chrome Web Store, open the R
 ## Frequently asked questions
 
 ### What is Load Fetcher?
-LoadFetcher is a Chrome extension for Amazon Relay, published by Fierce Trade LLC (checked October 14, 2026). NudoIQ is a separate one, with AutoBook at your minimum net profit.
+LoadFetcher is a Chrome extension for Amazon Relay, published by Fierce Trade LLC (checked December 31, 2026). NudoIQ is a separate one, with AutoBook at your minimum net profit.
 
 ### Is Load Fetcher a Chrome extension?
 Yes, it installs from the Chrome Web Store. NudoIQ is a separate Chrome extension. If you try both, run one load board extension at a time so they don't clash.
@@ -1765,25 +1763,25 @@ Yes, it installs from the Chrome Web Store. NudoIQ is a separate Chrome extensio
 No. It's a Chrome extension that works on Amazon's Relay load board. NudoIQ is a separate extension for the same board.
 
 ### What is a good Load Fetcher alternative?
-NudoIQ, if you want loads booked for you. It refreshes the load board and AutoBooks only loads that clear your minimum net profit. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
+NudoIQ, if you want loads booked for you. It refreshes the load board and AutoBooks only loads that clear your minimum net profit. You get 7 days free with no card. If you add no card, the trial just ends and nothing is charged. If you add one, it is $49.99 a month after the 7 days. Cancel anytime in Stripe billing.
 
 ### Is there a free Load Fetcher alternative?
-NudoIQ isn't free. Try it free for 7 days. No card required. Only $49.99 after the trial is over. Cancel anytime.
+NudoIQ isn't free. You get 7 days free with no card. After that it is $49.99 a month for any number of trucks, if you add a card. Cancel anytime in Stripe billing.
 
 ### Does Load Fetcher have a free trial?
-No. Its FAQ says it doesn't offer one (checked October 14, 2026). NudoIQ has one. Try it free for 7 days. No card required. Only $49.99 after the trial is over.
+Its pricing section doesn't list a free trial (checked December 31, 2026). NudoIQ has one. You get 7 days free with no card. If you add no card, the trial just ends and nothing is charged. If you add one, it is $49.99 a month after the 7 days. Cancel anytime in Stripe billing.
 
 ### Does Load Fetcher auto book loads?
-As of October 14, 2026, automatic booking isn't on LoadFetcher's store listing or plans, though its website's title mentions auto booking. NudoIQ's AutoBook books only loads that clear your minimum.
+As of December 31, 2026, automatic booking isn't on LoadFetcher's store listing or plans. The listing describes a Quick Book button that you click yourself. NudoIQ's AutoBook books only loads that clear your minimum.
 
 ### What is the best Amazon Relay extension?
-The best Amazon Relay extension is the one that does the job you're stuck on. For booking at your profit floor, net profit per load and scorecard dispute letters: NudoIQ.
+The best Amazon Relay extension is the one that does the job you're stuck on. For booking at your profit floor and scorecard dispute letters: NudoIQ.
 
 ### Does NudoIQ work in Spanish?
 Yes. NudoIQ's buttons and banners on the load board work in English and Spanish. Telegram messages are in English. LoadFetcher's listing language is English (United States).
 
 ### Can I switch from Load Fetcher to NudoIQ?
-Yes, in a few minutes. Turn off or remove LoadFetcher, add NudoIQ from the Chrome Web Store and start your 7 days free. Your Relay login stays the same.
+Yes. Turn off or remove LoadFetcher, add NudoIQ from the Chrome Web Store and start your 7 days free. Your Relay login stays the same.
 
 ### Is NudoIQ or Load Fetcher made by Amazon?
 No. NudoIQ is an independent product by Sami Enterprises LLC, not affiliated with, endorsed or sponsored by Amazon. LoadFetcher is published by Fierce Trade LLC.
@@ -1795,7 +1793,7 @@ It's LoadFetcher, sometimes written Load Fetcher. Lotfetcher is a common misspel
 Yes. The third button under a load opens One-Click Post A Truck. Its recommended bid isn't accurate at first and improves with use. See how Post A Truck works.
 
 ### How does NudoIQ decide which loads to book?
-Only loads that clear your Min Net Profit and it can fully price, up to your Max books. Alert mode just alerts. See what happens if you cancel a load.
+AutoBook books a load only when NudoIQ can work out its net profit and that net clears your Min Net Profit, up to your Max books. Alert mode does not book. See what happens if you cancel a load.
 
 ---
 
@@ -3686,16 +3684,15 @@ NudoIQ is rated 5.0 on the Chrome Web Store and used by 300+ carriers.
 
 | Feature | NudoIQ | LoadFetcher | Rocket Pro | Cardamon | RGD | SwiftRelay | EasyRelay |
 |---|---|---|---|---|---|---|---|
-| **Auto booking** | Yes | Not listed (Website only) | Yes | Yes | Yes | Yes | Not listed |
+| **Auto booking** | Yes | Not listed | Yes | Yes | Yes | Yes | Not listed |
 | **Booking at Min Net Profit** | Yes | Not listed | Not listed | Not listed | Not listed | Not listed | Not listed |
-| **Net profit per load** | Yes | Not listed | Not listed | Not listed | Not listed | Not listed | Not listed |
 | **Scorecard dispute letters** | Yes | Not listed | Not listed | Not listed | Not listed | Not listed | Not listed |
 | **Lane price history** | Yes | Yes | Not listed | Not listed | Not listed | Not listed | Not listed |
 | **Telegram alerts** | Yes | Yes (Plus plan) | Not listed | Not listed | Not listed | Not listed (Not verified) | Yes |
 
-Rows show what NudoIQ offers. Check: listed by the vendor. Dash: not listed. Checked October 5, 2026. We did not test them.
+Rows show what NudoIQ offers. Check: listed by the vendor. Dash: not listed. Checked October 5, 2026; LoadFetcher December 31, 2026. We did not test them.
 
-NudoIQ is the only extension of the seven with a check on all six rows.
+NudoIQ is the only extension of the seven with a check on all five rows.
 
 ## What only NudoIQ does
 
@@ -3715,7 +3712,7 @@ NudoIQ is independent and not affiliated with Amazon.
 ## Frequently asked questions
 
 ### Is NudoIQ the best Amazon Relay extension?
-Judge it on the facts. NudoIQ is the only Amazon Relay extension that books to your own minimum net profit and drafts scorecard dispute letters, and the only one in our side-by-side that lists all six core features (checked October 5, 2026).
+Judge it on the facts. NudoIQ is the only Amazon Relay extension that books to your own minimum net profit and drafts scorecard dispute letters, and the only one in our side-by-side that lists all five core features (checked October 5, 2026).
 
 ### Does NudoIQ have a free version?
 No free plan. NudoIQ starts with a 7-day free week with every feature, and you start it with just your email. Try it free for 7 days. No card required. Only $49.99 after the trial is over. Cancel anytime.
